@@ -18,6 +18,8 @@ Paper: [paper/small-words.pdf](paper/small-words.pdf) (source: `paper/small-word
   - An element of order 3 in it has a determined fixed structure.
   - The order-19 case uses an exhaustive computer search. It rules out the multiplier groups of order 3 and 9; both cases were checked by two independent programs (`s19_3.txt`, `wcheck_19_7.log`).
 
+- **Fixed subcodes.** Under a collineation of order 19 the fixed subcode has 26 possible split weight enumerators, all consistent with the mod-19 congruences; such a collineation preserves at most two hyperovals. Order 7 is likewise not excluded by these conditions.
+
 ## Code (`code/`)
 
 | File | Purpose |

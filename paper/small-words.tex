@@ -127,6 +127,18 @@ reduces to $\mathbb Z_{19}\rtimes W$, with $W$ a multiplier group of order $1$, 
 For $|W|=9$ ($5$ classes) and $|W|=3$ ($19$ classes), an exhaustive Algorithm X search finds no solution. Both cases were confirmed by an independent program (all invariant starters, without class reduction), and both programs find the known solutions for $n=16$.
 \end{proof}
 
+\section{Fixed subcodes}
+Let $\sigma$ be a collineation of prime order $p$. Words not fixed by $\sigma$ come in orbits of size $p$, so $A_w\equiv I_w\pmod p$, where $I_w$ counts $\sigma$-invariant words.
+The invariant words, contracted to one coordinate per $\sigma$-orbit, form a self-dual code $F$ whose word types $(a,b)$ ($a$ orbit coordinates, $b$ fixed coordinates) satisfy $pa+b\equiv 0\pmod 4$.
+\begin{proposition}\label{fixed}
+\begin{enumerate}
+\item For $p=19$ (fixed coordinates $P$ and $\infty$), $F$ is a self-dual $[20,10]$ code with $a\equiv b\pmod 4$; its split weight enumerator has two free parameters and exactly $26$ nonnegative integral solutions,
+all compatible with the congruences $A_w\equiv I_w\pmod{19}$ for every $w$ (with $A_w$ given by Gleason's theorem in terms of $A_{20},\dots,A_{56}$). In every solution $N(1,1)\le 3$; hence $\sigma$ preserves at most two hyperovals.
+\item For $p=7$ (fixed-point-free, one fixed coordinate $\infty$), $F$ is a self-dual $[50,25]$ code; its split weight enumerator has three free parameters, forces $N(48,0)=0$, and has nonnegative integral solutions.
+\item For $p=19$ a code $F$ with these properties exists ($e_8\oplus e_8$ on $16$ orbit coordinates together with $e_{17}+e_P$ and $e_{18}+e_\infty$). So these conditions alone do not exclude $p=19$, and the weight-enumerator conditions do not exclude $p=7$.
+\end{enumerate}
+\end{proposition}
+
 \section{Status}
 The method used by Lam et al.\ for $n=10$ would require control of the ten unknowns $A_{20},\dots,A_{56}$ of the weight enumerator; the results above are first steps on $A_{20}$ and $A_{24}$.
 \end{document}
