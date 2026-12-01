@@ -127,6 +127,24 @@ reduces to $\mathbb Z_{19}\rtimes W$, with $W$ a multiplier group of order $1$, 
 For $|W|=9$ ($5$ classes) and $|W|=3$ ($19$ classes), an exhaustive Algorithm X search finds no solution. Both cases were confirmed by an independent program (all invariant starters, without class reduction), and both programs find the known solutions for $n=16$.
 \end{proof}
 
+\begin{proposition}[words of weight $28$]\label{w28}
+Let $n=18$.
+\begin{enumerate}
+\item No collineation of order $7$ or $19$ preserves an odd set $T$ of $27$ points, and none of order $19$ preserves an even set of $28$ points.
+\item If a collineation of order $5$ (fixed subplane $\pi_0\cong PG(2,3)$) preserves an odd set $T$ of $27$ points, then $|T\cap\pi_0|\in\{2,7\}$.
+\item If a collineation of order $3$ whose fixed structure is a subplane $PG(2,3)$ preserves an odd $27$-set $T$, then $|T\cap\pi_0|\ne 12$.
+\end{enumerate}
+\end{proposition}
+\begin{proof}
+(1) is the congruence argument of Proposition~\ref{stabS}. For (2), $|T\cap\pi_0|\equiv 27\pmod 5$, and a line of $\pi_0$ meeting $T\cap\pi_0$ in $t$ points meets $T$ in the unique odd number $\le 9$ congruent to $t$ mod $5$.
+If $|T\cap\pi_0|=12$, the nine lines of $\pi_0$ avoiding the missing point meet $T$ in $9$ points; but nine such lines are too many, since counting gives at most four lines meeting an odd $27$-set in $9$ points.
+(3) is similar: the lines of $\pi_0$ avoiding the missing point give too many lines meeting $T$ in $7$ or $9$ points.
+\end{proof}
+\begin{remark}
+Combining the fixed-line counts $y_i\equiv f_i$ (mod the order of the collineation) with the integer counting program of point types also restricts how the fixed subplane can meet these words.
+For an order-$5$ collineation and an even $28$-set, $7$ of the $11$ possible intersection patterns are excluded. For an order-$3$ collineation with fixed subplane $PG(2,3)$, an even $24$-set cannot meet the subplane in $9$ or $12$ points.
+\end{remark}
+
 \section{Fixed subcodes}
 Let $\sigma$ be a collineation of prime order $p$. Words not fixed by $\sigma$ come in orbits of size $p$, so $A_w\equiv I_w\pmod p$, where $I_w$ counts $\sigma$-invariant words.
 The invariant words, contracted to one coordinate per $\sigma$-orbit, form a self-dual code $F$ whose word types $(a,b)$ ($a$ orbit coordinates, $b$ fixed coordinates) satisfy $pa+b\equiv 0\pmod 4$.

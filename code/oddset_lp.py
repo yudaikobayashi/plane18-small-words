@@ -1,6 +1,6 @@
 # Integer feasibility for an odd set T (|T|=t) or even set S in a plane of order n,
 # using line counts y_i and point types (lines through a point by intersection size).
-import sys, itertools
+import sys, itertools, os
 from scipy.optimize import milp, LinearConstraint, Bounds
 import numpy as np
 n=int(sys.argv[1]); t=int(sys.argv[2]); kind=sys.argv[3]  # 'odd' or 'even'
@@ -53,6 +53,16 @@ for i in sizes:
     for k,c in enumerate(inT):
         if c.get(i): d[('w',k)]=d.get(('w',k),0)+c[i]
     row(d,0)
+# congruences y_i = f_i (mod 5): env CONG='i:f,...' adds integer k_i
+if os.environ.get('CONG'):
+    cong=dict(tuple(map(int,x.split(':'))) for x in os.environ['CONG'].split(','))
+    for i in sizes:
+        f=cong.get(i,0)
+        vars_.append(('k',i)); idx[('k',i)]=len(vars_)-1
+        for r in A: pass
+    A=[np.concatenate([r,np.zeros(len(sizes))]) for r in A]
+    for i in sizes:
+        f=cong.get(i,0); r=np.zeros(len(vars_)); r[idx[('y',i)]]=1; r[idx[('k',i)]]=-int(os.environ.get('MOD','5')); A.append(r); lo.append(f); hi.append(f)
 # extra: forbid listed sizes via argv
 for a in sys.argv[4:]:
     i=int(a); row({('y',i):1},0)
