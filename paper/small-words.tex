@@ -1,0 +1,122 @@
+\documentclass[11pt]{amsart}
+\usepackage{amssymb}
+\newtheorem{theorem}{Theorem}\newtheorem{lemma}[theorem]{Lemma}\newtheorem{proposition}[theorem]{Proposition}\newtheorem{corollary}[theorem]{Corollary}
+\theoremstyle{remark}\newtheorem{remark}[theorem]{Remark}
+\title{Small words in the binary code of a projective plane of order 18}
+\author{Yudai Kobayashi}
+\date{December 2026. Not peer reviewed.}
+\begin{document}
+\maketitle
+\begin{abstract}
+Let $\Pi$ be a hypothetical projective plane of order $18$ and $\hat C$ its extended binary code, a doubly-even self-dual $[344,172,20]$ code.
+We show that $\hat C$ has no word of weight $24$ through the extension coordinate; in fact no plane of order $n>16$ has an odd set of size $n+5$,
+and $n=16$ is sharp, attained exactly by Baer subplanes. We describe the local structure of the remaining small words (hyperovals and even sets of size $24$),
+and restrict the stabilizer of a hyperoval to order $1,3,5$ or $19$, the last case forcing a cyclic stabilizer.
+The case $19$ uses an exhaustive computer search.
+\end{abstract}
+
+\section{Setting}
+Let $\Pi$ have order $n$ and $N=n^2+n+1$ points. A point set $S$ is \emph{even} (resp.\ \emph{odd}) if every line meets it in an even (resp.\ odd) number of points.
+For $n\equiv 2\pmod 4$ the extended binary code $\hat C$ (lines extended by a coordinate $\infty$ equal to $1$) is doubly-even and self-dual
+(MacWilliams, Sloane and Thompson). A word of $\hat C$ with $\infty$-coordinate $0$ is an even set; a word with $\infty$-coordinate $1$ is an odd set
+of size one less than its weight. A nonempty even set has at least $n+2$ points, with equality exactly for hyperovals.
+
+\begin{lemma}\label{mod4}
+Let $n\equiv 2\pmod 4$. Every even set has size $\equiv 0\pmod 4$, and two even sets meet in an even number of points.
+In particular two hyperovals meet in an even number $k\le (n+2)/2$ of points. If $k=(n+2)/2$, their symmetric difference is a third hyperoval,
+and the lines meeting each of the three pairwise intersections in one point define a Latin square of order $(n+2)/2$.
+\end{lemma}
+\begin{proof}
+$(S,0)$ is orthogonal to every extended line, so it lies in $\hat C^\perp=\hat C$, which is doubly-even and self-orthogonal.
+For hyperovals $H_1,H_2$, the set $H_1\triangle H_2$ is even of size $2(n+2)-2k\ge n+2$. In the extremal case put $A=H_1\cap H_2$,
+$B=H_1\setminus H_2$, $C=H_2\setminus H_1$. A line meets $(A,B,C)$ in $(0,0,0)$, in two points of one part, or in $(1,1,1)$, and the lines of the last type
+give a map $A\times B\to C$ that is a Latin square.
+\end{proof}
+
+\begin{theorem}\label{odd}
+A projective plane of order $n>16$ contains no odd set of size $n+5$. For $n=16$ the odd sets of size $21$ are exactly the subplanes of order $4$.
+Consequently, for $n=18$ every word of weight $24$ in $\hat C$ is an even set.
+\end{theorem}
+\begin{proof}
+Let $T$ be odd with $|T|=n+5$. For $P\notin T$, the $n+1$ lines through $P$ meet $T$ in odd numbers $\ge 1$ summing to $n+5$,
+so every line through a point outside $T$ meets $T$ in $1$, $3$ or $5$ points. If a line $L$ lies in $T$, then $T\setminus L$ is a nonempty even set of $4<n+2$ points, which is impossible.
+Hence every line meets $T$ in $1$, $3$ or $5$ points. Let $y_i$ be the number of lines meeting $T$ in $i$ points. Counting lines, incidences and collinear pairs,
+\[ y_1+y_3+y_5=N,\qquad y_1+3y_3+5y_5=(n+1)(n+5),\qquad 3y_3+10y_5=\binom{n+5}{2}, \]
+so $y_5=(n-2)(n-4)/8$ and $y_3=n(16-n)/4$, which is negative for $n>16$.
+For $n=16$ we get $y_3=0$ and $y_5=21$. Each point of $T$ lies on $(|T|-1)/4=5$ lines meeting $T$ in $5$ points, and two points of $T$ lie on a unique such line,
+so $T$ with these lines is a projective plane of order $4$. Conversely, a subplane of order $4$ in a plane of order $16$ meets every line in $1$ or $5$ points.
+\end{proof}
+\begin{remark}
+For $n=10$ the same count gives $(y_1,y_3,y_5)=(90,15,6)$, so the weight-$15$ case treated by MacWilliams, Sloane and Thompson is not excluded by counting alone.
+\end{remark}
+
+\section{Even sets of size 24}
+\begin{proposition}\label{w24}
+Let $n=18$, let $S$ be an even set of $24$ points, and let $x_k$ be the number of lines meeting $S$ in $k$ points. Then $x_k=0$ for $k\notin\{0,2,4,6\}$, and
+\[ x_4+3x_6=12,\qquad x_2=204+3x_6,\qquad x_0=127-x_6. \]
+Each point of $S$ lies on two $4$-lines or on one $6$-line. The $6$-lines are pairwise disjoint inside $S$, and the $4$-lines form a simple $4$-regular graph $G$
+(vertices the $4$-lines, edges the points of $S$ on them). In particular $x_6\ne 3$. Moreover:
+\begin{enumerate}
+\item if $x_6=4$, the four $6$-lines are either concurrent or no three of them are concurrent;
+\item if $x_6=2$, $G$ is the octahedron; none of the three intersection points of antipodal $4$-lines lies on exactly one $6$-line, and at most one of them is the point where the two $6$-lines meet.
+\end{enumerate}
+\end{proposition}
+\begin{proof}
+Through $s\in S$ there are $19$ lines, each containing an odd number of further points of $S$, these numbers summing to $23$. The excess $4$ is
+either two $4$-lines or one $6$-line. The formulas follow by counting incidences and pairs. If $x_6=3$ then $x_4=3$, and there is no $4$-regular graph on $3$ vertices.
+For (1), if exactly three $6$-lines pass through a point $Q$, the other lines through $Q$ meet $S$ only in points of the fourth $6$-line, one point each, a contradiction.
+For (2), let $P_A=A_1\cap A_2$ for antipodal $4$-lines $A_1,A_2$; it lies off $S$, and no other $4$-line passes through it. If $P_A$ lay on $M_1$ but not on $M_2$, the six points of $M_2$
+would have to be paired, by lines through $P_A$, with the four points of $S$ on neither $A_1,A_2$ nor a $6$-line, which is impossible. The points $P_A,P_B,P_C$ are distinct, since adjacent $4$-lines meet inside $S$,
+so at most one of them equals $M_1\cap M_2$.
+\end{proof}
+
+\begin{proposition}[the concurrent case]\label{net}
+Suppose $x_6=4$ with the four $6$-lines concurrent at $Q$. Dually, the lines not through $Q$ form an affine plane of order $18$, in which the four classes
+give two mutually orthogonal Latin squares $L,M$ of order $18$. With $R,C$ the chosen $6$ rows and columns and $X,Y$ the chosen $6$ symbols of $L$ and $M$, the condition is
+\[ [r\in R]+[c\in C]+[L(r,c)\in X]+[M(r,c)\in Y]\in\{0,2\}\quad\text{for every cell } (r,c). \]
+Equivalently: $L(R\times C)$ avoids $X$, every symbol outside $X$ occurs exactly $3$ times in $R\times C$, and $M$ is an orthogonal mate of $L$ whose $Y$-classes
+tile the set $D=\bigl(R\times C^c\cap L^{-1}(X^c)\bigr)\cup\bigl(R^c\times C\cap L^{-1}(X^c)\bigr)\cup\bigl(R^c\times C^c\cap L^{-1}(X)\bigr)$ by $6$ transversals.
+\end{proposition}
+\begin{remark}
+The analogous configuration exists for $n=12$ (with $6$ replaced by $4$), so no general obstruction is expected; for $n=18$ it is open.
+A computer search shows that the first half of the condition (tiling $D$ by $6$ transversals of $L$) is satisfiable for $n=18$.
+\end{remark}
+
+\begin{proposition}\label{stabS}
+Let $S$ be an even set of $24$ points in a plane of order $18$. No collineation of order $7$ or $19$ preserves $S$.
+If a collineation $\rho$ of order $5$ preserves $S$, then $x_6=4$, $x_4=0$, the four $6$-lines are in general position,
+and they are the tangents of a conic $\{c_1,\dots,c_4\}$ of the fixed subplane $\pi_0\cong PG(2,3)$, each tangent meeting $S$ in its point of contact and one $\rho$-orbit of $5$ points.
+If an elation of order $3$ preserves $S$, then $x_6=4$ and the four $6$-lines pass through its center.
+\end{proposition}
+\begin{proof}
+Elements of order $7$ are fixed-point-free and $7\nmid 24$; an element of order $19$ fixes one point and $24\not\equiv 0,1\pmod{19}$.
+For $\rho$ of order $5$, $T=S\cap\pi_0$ has $|T|\equiv 24\equiv 4\pmod 5$, so $|T|\in\{4,9\}$, and a line $L$ of $\pi_0$ satisfies $|L\cap S|\equiv|L\cap T|\pmod 5$ with $|L\cap S|\in\{0,2,4,6\}$; hence $|L\cap T|\ne 3$, and $|L\cap T|=1$ forces a $6$-line.
+If $|T|=9$, a point of the $4$-point complement lies on a line of $\pi_0$ meeting the complement only in that point, i.e.\ meeting $T$ in $3$ points; impossible.
+So $|T|=4$ with no three collinear (four collinear points would give $12$ tangent $6$-lines), i.e.\ $T$ is a conic of $PG(2,3)$, whose four tangents are $6$-lines; since $x_6\le 4$ there are no others,
+each tangent carries one further orbit of $5$ points, and the $4+20$ points exhaust $S$. Tangents of a conic in $PG(2,3)$ are never three concurrent.
+For an elation with center $Q$ and axis $\ell$, every line through $Q$ is fixed; a line $L\ne\ell$ through $Q$ meets the axis only in $Q$, so $|L\cap S|\equiv[Q\in S]\pmod 3$. $Q\in S$ would put $18$ lines with $4$ points through $Q$, so $Q\notin S$,
+and the lines through $Q$ other than $\ell$ meet $S$ in $0$ or $6$ points. Hence $6a+|\ell\cap S|=24$ with $a\le 4$, giving $(a,|\ell\cap S|)=(4,0)$ or $(3,6)$; in both cases the four $6$-lines pass through $Q$.
+\end{proof}
+
+\section{Stabilizers of hyperovals}
+\begin{theorem}\label{stab}
+Let $H$ be a hyperoval of a plane of order $18$. Then $|\mathrm{Stab}(H)|\in\{1,3,5,19\}$, and if $19$ divides it then $\mathrm{Stab}(H)\cong\mathbb Z_{19}$.
+An element of order $3$ in $\mathrm{Stab}(H)$ fixes exactly $7$ points, all on a secant $ab$ with $a,b\in H$, and exactly $7$ lines, all through a point $Q\in ab\setminus H$; the six fixed lines other than $ab$ are passants.
+\end{theorem}
+\begin{proof}[Sketch]
+By Hughes there are no involutions, and from earlier work $|\mathrm{Aut}\,\Pi|=3^a m$ with $m\in\{1,5,7,19,49,343\}$; elements of order $7$ are fixed-point-free and cannot preserve $20$ points.
+An element of order $3$ fixes a substructure meeting $H$ in an arc of at most $4$ points, and the number of fixed points on $H$ is $\equiv 20\pmod 3$, hence exactly $2$.
+A fixed line through $a$ is a secant whose two points of $H$ cannot be swapped by an element of order $3$, so it must be $ab$; the same holds for $b$.
+By the classification of fixed structures of elements of order $3$ in a plane of order $18$ (a subplane of order $2$ or $3$, or a flag type: $k$ fixed points on a line $\ell$ and $k$ fixed lines through a point $Q\in\ell$, $k\in\{1,7,13,19\}$),
+subplanes are excluded since $a$ would lie on several fixed lines, and $k=1$ since $a,b$ are fixed. Hence $\ell=ab$, $Q\notin H$, and the $k-1$ fixed lines through $Q$ other than $ab$ are passants; as $Q$ lies on only $9$ passants, $k=7$.
+A group $P$ of order $9$ in $\mathrm{Stab}(H)$ is then impossible: if $P\cong\mathbb Z_3^2$, the number of orbits $(343+8\cdot 7)/9$ is not an integer; if $P=\langle g\rangle\cong\mathbb Z_9$, the $336$ points not fixed by $g^3$ would split into orbits of size $9$.
+An element of order $5$ has no fixed point on $H$ (its fixed subplane is $PG(2,3)$, whose $13$ lines are passants). An element $g$ of order $15$ would therefore put the two fixed points of $g^5$
+in a $g$-orbit of size $5$, a contradiction; groups of order $15$ and $45$ contain such elements.
+If $\sigma$ of order $19$ preserves $H$, it fixes one point of $H$ and permutes the rest regularly. The action on $H$ is faithful, and Burnside's theorem with the list of $2$-transitive groups of degree $20$
+reduces to $\mathbb Z_{19}\rtimes W$, with $W$ a multiplier group of order $1$, $3$ or $9$. The outside orbits give a $1$-factorization of $K_{18}$ on $\mathbb Z_{19}^*$ containing a starter, and the plane condition becomes an exact cover.
+For $|W|=9$ ($5$ classes) and $|W|=3$ ($19$ classes), an exhaustive Algorithm X search finds no solution. The $|W|=9$ case was confirmed by an independent program, and both programs find the known solutions for $n=16$.
+\end{proof}
+
+\section{Status}
+The method used by Lam et al.\ for $n=10$ would require control of the ten unknowns $A_{20},\dots,A_{56}$ of the weight enumerator; the results above are first steps on $A_{20}$ and $A_{24}$.
+\end{document}

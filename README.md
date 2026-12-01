@@ -1,0 +1,35 @@
+# Small words in the binary code of a projective plane of order 18
+
+**Not peer reviewed.** Working notes on the smallest codewords of the extended binary code of a hypothetical projective plane of order 18 (a doubly-even self-dual [344,172,20] code).
+
+Paper: [paper/small-words.pdf](paper/small-words.pdf) (source: `paper/small-words.tex`).
+
+## Results
+
+- **Odd sets.** No projective plane of order n > 16 contains a set of n+5 points meeting every line in an odd number of points. The bound is sharp: for n = 16 such sets are exactly the subplanes of order 4. For n = 18 this means every weight-24 codeword is an even set.
+- **Even sets.** Even sets have size divisible by 4. Two hyperovals meet in an even number of points, at most 10.
+- **Even sets of size 24.**
+  - Local structure: lines meet the set in 0, 2, 4 or 6 points, and the 4-point lines form a 4-regular graph.
+  - Exactly three 6-point lines is impossible.
+  - When four 6-point lines are concurrent, the question becomes one about two orthogonal Latin squares of order 18.
+  - No collineation of order 7 or 19 preserves such a set. A collineation of order 5 forces a rigid structure built from a conic of PG(2,3). An elation of order 3 forces the concurrent case.
+- **Hyperoval stabilizers.**
+  - The stabilizer of a hyperoval is trivial or cyclic of order 3, 5 or 19.
+  - An element of order 3 in it has a determined fixed structure.
+  - The order-19 case uses an exhaustive computer search. It rules out the multiplier groups of order 3 and 9, and was checked by two independent programs.
+
+## Code (`code/`)
+
+| File | Purpose |
+|---|---|
+| `oddset_lp.py` | Integer counting check for odd and even sets (line sizes and point types). |
+| `pairlp.py`, `biglp.py`, `x6_1.py` | Refined counting checks for weight-24 even sets. |
+| `dlxsym.cpp` | Algorithm X search for hyperovals with stabilizer Z19 ⋊ W. `s19_3.txt` is its log for \|W\| = 3. |
+| `wcheck.py` | Independent Python search for the same cases, without class reduction. |
+| `dtiling.py` | SAT model for the first half of the concurrent Latin-square condition. |
+| `gleason.py`, `congr.py`, `fpart.py`, `fpart2.py` | Weight enumerator (Gleason) and mod-p congruences under a collineation of prime order. |
+| `diffquot.py` | Difference-count condition for hyperovals with a cyclic stabilizer of order 19. |
+
+Python 3.12 with python-sat, OR-Tools, SciPy, SymPy and NetworkX. The C++ programs build with `g++ -O2`.
+
+Related: [plane-order-18-collineation-groups](https://github.com/yudaikobayashi/plane-order-18-collineation-groups).
