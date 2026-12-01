@@ -16,7 +16,7 @@ Paper: [paper/small-words.pdf](paper/small-words.pdf) (source: `paper/small-word
 - **Hyperoval stabilizers.**
   - The stabilizer of a hyperoval is trivial or cyclic of order 3, 5 or 19.
   - An element of order 3 in it has a determined fixed structure.
-  - The order-19 case uses an exhaustive computer search. It rules out the multiplier groups of order 3 and 9, and was checked by two independent programs.
+  - The order-19 case uses an exhaustive computer search. It rules out the multiplier groups of order 3 and 9; both cases were checked by two independent programs (`s19_3.txt`, `wcheck_19_7.log`).
 
 ## Code (`code/`)
 
