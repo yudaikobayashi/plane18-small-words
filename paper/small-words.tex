@@ -138,7 +138,8 @@ Let $n=18$.
 \begin{proof}
 (1) is the congruence argument of Proposition~\ref{stabS}. For (2), $|T\cap\pi_0|\equiv 27\pmod 5$, and a line of $\pi_0$ meeting $T\cap\pi_0$ in $t$ points meets $T$ in the unique odd number $\le 9$ congruent to $t$ mod $5$.
 If $|T\cap\pi_0|=12$, the nine lines of $\pi_0$ avoiding the missing point meet $T$ in $9$ points; but nine such lines are too many, since counting gives at most four lines meeting an odd $27$-set in $9$ points.
-(3) is similar: the lines of $\pi_0$ avoiding the missing point give too many lines meeting $T$ in $7$ or $9$ points.
+For (3), the nine lines of $\pi_0$ avoiding the missing point meet $T\cap\pi_0$ in $4$ points, hence meet $T$ in $7$ points, while at most eight lines can meet an odd $27$-set in $7$ points.
+The bounds of at most four lines with $9$ points and at most eight with $7$ points come from the integer counting program over point types (\texttt{oddset\_lp.py}).
 \end{proof}
 \begin{remark}
 Combining the fixed-line counts $y_i\equiv f_i$ (mod the order of the collineation) with the integer counting program of point types also restricts how the fixed subplane can meet these words.
