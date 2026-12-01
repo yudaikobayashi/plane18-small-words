@@ -98,6 +98,16 @@ For an elation with center $Q$ and axis $\ell$, every line through $Q$ is fixed;
 and the lines through $Q$ other than $\ell$ meet $S$ in $0$ or $6$ points. Hence $6a+|\ell\cap S|=24$ with $a\le 4$, giving $(a,|\ell\cap S|)=(4,0)$ or $(3,6)$; in both cases the four $6$-lines pass through $Q$.
 \end{proof}
 
+\begin{proposition}\label{imprim}
+In the concurrent case of Proposition~\ref{net} ($n=18$, $m=6$) there is no solution in which the rows, the columns and the symbols of $L$ and of $M$ are partitioned into blocks of a common size $d\in\{2,3,6\}$,
+with $R,C,X,Y$ unions of blocks and both $L$ and $M$ mapping pairs of blocks to blocks.
+\end{proposition}
+\begin{proof}
+Such $L,M$ induce a pair of orthogonal Latin squares of order $18/d$ satisfying the same condition with $m'=6/d$.
+For $d=2$, $m'=3$ is odd, while the condition forces $m'$ even (an unchosen row meets the chosen columns in $m'/2$ cells with symbol in $X$).
+For $d=3$ there are no orthogonal Latin squares of order $6$. For $d=6$ an exhaustive check of the orthogonal pairs of order $3$ finds no solution.
+\end{proof}
+
 \section{Stabilizers of hyperovals}
 \begin{theorem}\label{stab}
 Let $H$ be a hyperoval of a plane of order $18$. Then $|\mathrm{Stab}(H)|\in\{1,3,5,19\}$, and if $19$ divides it then $\mathrm{Stab}(H)\cong\mathbb Z_{19}$.

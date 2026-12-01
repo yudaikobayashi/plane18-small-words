@@ -11,7 +11,7 @@ Paper: [paper/small-words.pdf](paper/small-words.pdf) (source: `paper/small-word
 - **Even sets of size 24.**
   - Local structure: lines meet the set in 0, 2, 4 or 6 points, and the 4-point lines form a 4-regular graph.
   - Exactly three 6-point lines is impossible.
-  - When four 6-point lines are concurrent, the question becomes one about two orthogonal Latin squares of order 18.
+  - When four 6-point lines are concurrent, the question becomes one about two orthogonal Latin squares of order 18; no solution can respect a common block partition (block size 2, 3 or 6).
   - No collineation of order 7 or 19 preserves such a set. A collineation of order 5 forces a rigid structure built from a conic of PG(2,3). An elation of order 3 forces the concurrent case.
 - **Hyperoval stabilizers.**
   - The stabilizer of a hyperoval is trivial or cyclic of order 3, 5 or 19.
