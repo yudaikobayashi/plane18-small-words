@@ -171,6 +171,34 @@ A group of order $49$ acts semiregularly on points, so it cannot preserve $S$.
 If $7$ divides $|\mathrm{Stab}(S)|$, then $\mathrm{Stab}(S)$ is $\mathbb{Z}_7$ or $\mathbb{Z}_7\rtimes\mathbb{Z}_3$. Suppose instead that a Sylow $7$-subgroup $P$ is not normal. Then it has $3^6$ conjugates and is self-normalizing, so Burnside's transfer theorem gives a normal complement $K$ of order $3^6$ on which $\tau$ acts fixed-point-freely. Then $\tau$ also acts fixed-point-freely on $K/\Phi(K)$, which forces $\dim K/\Phi(K)\equiv0\pmod6$. So $K$ is elementary abelian of order $3^6$, contradicting Proposition~\ref{s28}.
 \end{remark}
 
+
+\begin{theorem}\label{sylow3}
+Let $P$ be a $3$-group preserving an even $24$-set $S$. Then $|P|\le 3$ if $x_6=2$; $|P|\le9$ if $x_6\in\{0,1\}$ or the four $6$-lines are in general position; and $|P|\le27$ in the concurrent case. No collineation of order $27$ preserves an even $24$-set, an odd $27$-set or an even $28$-set.
+\end{theorem}
+\begin{proof}[Sketch; details in \texttt{agents/3groups.md}]
+\emph{Preliminary facts.}
+(a) An element of order $3$ never fixes a Fano subplane, because the $16$ non-fixed points of a fixed line cannot split into $3$-cycles. So its fixed structure is of flag type or a subplane $PG(2,3)$.
+(b) If $g$ has order $9$, then $|\mathrm{Fix}(g^3)|\equiv343\equiv1\pmod 9$, so $g^3$ is of flag type with one fixed point, or an elation.
+(c) If $g$ had order $27$, then $g^9$ would be an elation by the same argument, and the points of $X$ off its axis would form orbits of length $27$; this is impossible for all three sets.
+
+\emph{Fixed $4$-lines.} An element of flag type fixes no $4$-line, since its fixed lines meet $S$ in $0$ or $6$ points. An element of subplane type fixes either no $4$-line or exactly six, and in the latter case $S\cap\pi_0$ is a triangle.
+
+\emph{The case $x_6=2$.} The $4$-lines form an octahedron. An element fixing all six vertices would fix the $12$ points of $S$ on them, which is too many. So $P$ acts semiregularly on the six vertices, and $|P|\le3$.
+
+\emph{The case $x_6=1$.} If $|P|=27$, Burnside's lemma on the nine $4$-lines forces three orbits of size $3$ and $P\cong\mathbb{Z}_3^3$. This group contains an element fixing exactly $3$ of the lines, which is impossible.
+
+\emph{The case $x_6=0$.} The orbits on $S$ have length at most $9$. For $|P|=27$, Burnside's lemma with $|S\cap\mathrm{Fix}(g)|\le3$ allows at most $3$ orbits, too few to cover $24$ points.
+
+\emph{General position.} The kernel of the action on the four $6$-lines fixes their six intersection points. These contain a quadrangle, so every non-identity element of the kernel fixes the same subplane $PG(2,3)$ pointwise. Hence the kernel acts semiregularly off it and has order at most $3$.
+
+\emph{The concurrent case.} The kernel $K$ has orbits of length at most $9$ on the $216$ lines meeting $S$ in two points. Such a line is fixed by at most a subgroup of order $3$, of subplane type. If $|K|=27$, the $216$ lines would need $24>13$ such subgroups, which is impossible. So $|K|\le9$ and $|P|\le27$.
+\end{proof}
+\begin{remark}
+For odd $27$-sets and even $28$-sets, the same methods exclude an abelian subgroup of order $27$, so the Sylow $3$-subgroup has order at most $27$. Groups $\mathbb{Z}_3^3$ all of whose elements are of flag type are excluded by hand. Those containing a subplane-type element are excluded by an integer program on Burnside's mark equations for points, lines and the set; this uses a single implementation that has not been re-implemented.
+
+In the concurrent case, the $4$-net condition alone does not exclude $|P|=27$: solutions exist with $P$ extraspecial of order $27$ acting.
+\end{remark}
+
 \begin{theorem}\label{gen81}
 Let $X$ be a codeword of $\widehat C$ of weight $w$ with $20<w<56$. Unless $w=36$ and $X$ is an even set, $\mathrm{Stab}(X)$ has no abelian subgroup of order $\ge81$.
 \end{theorem}
