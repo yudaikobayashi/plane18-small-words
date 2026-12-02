@@ -98,6 +98,19 @@ For an elation with center $Q$ and axis $\ell$, every line through $Q$ is fixed;
 and the lines through $Q$ other than $\ell$ meet $S$ in $0$ or $6$ points. Hence $6a+|\ell\cap S|=24$ with $a\le 4$, giving $(a,|\ell\cap S|)=(4,0)$ or $(3,6)$; in both cases the four $6$-lines pass through $Q$.
 \end{proof}
 
+\begin{theorem}\label{stabS5}
+If $5$ divides $|\mathrm{Stab}(S)|$ for an even $24$-set $S$, then $\mathrm{Stab}(S)\cong\mathbb{Z}_5$. Hence the stabilizer of an even $24$-set is a $3$-group or $\mathbb{Z}_5$.
+\end{theorem}
+\begin{proof}
+By the collineation-order restrictions for $n=18$ and Proposition~\ref{stabS}, $G=\mathrm{Stab}(S)$ has order $3^a5^b$ with $b\le1$; let $\rho\in G$ have order $5$ and let $K$ be the kernel of the action of $G$ on the four tangents $t_1,\dots,t_4$.
+An element $\sigma\in K$ of order $3$ fixes the six points $t_i\cap t_j$, which contain a quadrangle. Its closure is $\pi_0$, so $\mathrm{Fix}(\sigma)\supseteq\pi_0$. An element of order $3$ fixes at most $13$ points, so $\mathrm{Fix}(\sigma)=\pi_0$. Then $|S\cap\mathrm{Fix}(\sigma)|=4\not\equiv 24\pmod 3$, a contradiction. Hence $K=\langle\rho\rangle$.
+Since $G/K\le S_4$ has $3$-power order, either $G=K$ or $|G|=15$.
+In the latter case $G$ is cyclic, so an element $\sigma$ of order $3$ commutes with $\rho$. It therefore preserves $\pi_0$ and the conic, and acts nontrivially on $\pi_0$ because it moves the tangents.
+A collineation of $PG(2,3)$ of order $3$ that preserves a conic fixes exactly one point of the plane, a point $c_i$ of the conic (a direct check of the $8$ such elements).
+The set $\mathrm{Fix}(\sigma)$ is $\rho$-invariant, and the only point of it that $\rho$ fixes is $c_i$, so $|\mathrm{Fix}(\sigma)|\equiv1\pmod5$. With $|\mathrm{Fix}(\sigma)|\in\{1,7,13,19\}$ this gives $\mathrm{Fix}(\sigma)=\{c_i\}$.
+But $c_i\in S$, so $|S\cap\mathrm{Fix}(\sigma)|=1\not\equiv0\pmod3$, a contradiction.
+\end{proof}
+
 \begin{proposition}\label{imprim}
 In the concurrent case of Proposition~\ref{net} ($n=18$, $m=6$) there is no solution in which the rows, the columns and the symbols of $L$ and of $M$ are partitioned into blocks of a common size $d\in\{2,3,6\}$,
 with $R,C,X,Y$ unions of blocks and both $L$ and $M$ mapping pairs of blocks to blocks.

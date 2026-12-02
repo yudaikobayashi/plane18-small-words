@@ -13,6 +13,7 @@ Paper: [paper/small-words.pdf](paper/small-words.pdf) (source: `paper/small-word
   - Exactly three 6-point lines is impossible.
   - When four 6-point lines are concurrent, the question becomes one about two orthogonal Latin squares of order 18; no solution can respect a common block partition (block size 2, 3 or 6).
   - No collineation of order 7 or 19 preserves such a set. A collineation of order 5 forces a rigid structure built from a conic of PG(2,3). An elation of order 3 forces the concurrent case.
+  - The stabilizer of such a set is a 3-group or cyclic of order 5 (no order 15, no larger group containing an element of order 5).
 - **Hyperoval stabilizers.**
   - The stabilizer of a hyperoval is trivial or cyclic of order 3, 5 or 19.
   - An element of order 3 in it has a determined fixed structure.
@@ -30,6 +31,7 @@ Paper: [paper/small-words.pdf](paper/small-words.pdf) (source: `paper/small-word
 | `wcheck.py` | Independent Python search for the same cases, without class reduction. |
 | `dtiling.py` | SAT model for the first half of the concurrent Latin-square condition. |
 | `gleason.py`, `congr.py`, `fpart.py`, `fpart2.py` | Weight enumerator (Gleason) and mod-p congruences under a collineation of prime order. |
+| `pg23_conic3.py` | Order-3 collineations of PG(2,3) preserving a conic (each fixes exactly one point). |
 | `diffquot.py` | Difference-count condition for hyperovals with a cyclic stabilizer of order 19. |
 
 Python 3.12 with python-sat, OR-Tools, SciPy, SymPy and NetworkX. The C++ programs build with `g++ -O2`.
