@@ -14,6 +14,7 @@ Paper: [paper/small-words.pdf](paper/small-words.pdf) (source: `paper/small-word
   - When four 6-point lines are concurrent, the question becomes one about two orthogonal Latin squares of order 18; no solution can respect a common block partition (block size 2, 3 or 6).
   - No collineation of order 7 or 19 preserves such a set. A collineation of order 5 forces a rigid structure built from a conic of PG(2,3). An elation of order 3 forces the concurrent case.
   - The stabilizer of such a set is a 3-group of order at most 3^6 or cyclic of order 5.
+- **Even sets of size 28.** No abelian subgroup of order 81 or more stabilizes one. If 5 divides the order of the stabilizer, the stabilizer is cyclic of order 5. Along the way: no even 28-set contains a subplane of order 3 whose lines meet the set only in the subplane.
 - **Odd sets of size 27** (weight-28 words through the extra coordinate). The stabilizer is a 3-group of order at most 3^6 or cyclic of order 5. Neither stabilizer contains an abelian subgroup of order 81 or more.
 - **Hyperoval stabilizers.**
   - The stabilizer of a hyperoval is trivial or cyclic of order 3, 5 or 19.
@@ -34,6 +35,7 @@ Paper: [paper/small-words.pdf](paper/small-words.pdf) (source: `paper/small-word
 | `gleason.py`, `congr.py`, `fpart.py`, `fpart2.py` | Weight enumerator (Gleason) and mod-p congruences under a collineation of prime order. |
 | `pg23_conic3.py` | Order-3 collineations of PG(2,3) preserving a conic (each fixes exactly one point). |
 | `odd27_s15.py` | No element of order 15 preserves an odd 27-set (weight-28 words through the extra coordinate). |
+| `even28_s15.py` | Commuting elements of order 3 and 5 on an even 28-set (only the case S ⊇ PG(2,3) survives, excluded by hand). |
 | `diffquot.py` | Difference-count condition for hyperovals with a cyclic stabilizer of order 19. |
 
 Python 3.12 with python-sat, OR-Tools, SciPy, SymPy and NetworkX. The C++ programs build with `g++ -O2`.

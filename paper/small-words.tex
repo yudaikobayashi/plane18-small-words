@@ -132,7 +132,29 @@ If all $\ell_g$ coincide, $X$ lies on a line, which is absurd. Since $\mathrm{Fi
 
 \emph{Sylow $3$-subgroups.} A group of order $3^n$ has an abelian subgroup of order $3^m$ with $m(m+1)/2\ge n$, so $n\le 6$.
 
-\emph{The case $5\mid|\mathrm{Stab}(X)|$.} For $S$ this is Theorem~\ref{stabS5}. For $T$, the computer check following Proposition~ef{w28} excludes elements of order $15$, so $G=\mathrm{Stab}(T)$ is $\mathbb{Z}_5$ or a Frobenius group $Q\rtimes\mathbb{Z}_5$. In the second case, $\mathbb{Z}_5$ acts fixed-point-freely on the center $Z(Q)$, so $|Z(Q)|\equiv1\pmod5$ and $|Z(Q)|\ge81$, which is excluded.
+\emph{The case $5\mid|\mathrm{Stab}(X)|$.} For $S$ this is Theorem~\ref{stabS5}. For $T$, the computer check following Proposition~
+ef{w28} excludes elements of order $15$, so $G=\mathrm{Stab}(T)$ is $\mathbb{Z}_5$ or a Frobenius group $Q\rtimes\mathbb{Z}_5$. In the second case, $\mathbb{Z}_5$ acts fixed-point-freely on the center $Z(Q)$, so $|Z(Q)|\equiv1\pmod5$ and $|Z(Q)|\ge81$, which is excluded.
+\end{proof}
+
+\begin{proposition}\label{s28}
+Let $S$ be an even $28$-set. Then $\mathrm{Stab}(S)$ has no abelian subgroup of order $\ge81$. If $5$ divides $|\mathrm{Stab}(S)|$, then $\mathrm{Stab}(S)\cong\mathbb{Z}_5$.
+\end{proposition}
+\begin{proof}
+\emph{Abelian subgroups.} The proof of Theorem~\ref{abel81} goes through unchanged up to the point where every line of $\Lambda$ meets $S$ in $0$ or $6$ points (even, at most $10$, and a union of orbits of length $3$ or $9$). Then $6\mid28$, a contradiction.
+
+\emph{The case $5\mid|\mathrm{Stab}(S)|$.} Let $\rho$ have order $5$, with fixed subplane $\pi_0\cong PG(2,3)$. Suppose an element $\sigma$ of order $3$ commutes with $\rho$. Checking all subsets of $\pi_0$ of sizes $3$, $8$ and $13$ against the elements of order $3$ of $PGL(3,3)$, as for odd $27$-sets (\texttt{even28\_s15.py}), leaves only one case: $\pi_0\subseteq S$, with each line of $\pi_0$ meeting $S$ exactly in its $4$ points of $\pi_0$. We show this case is impossible, without using $\rho$.
+
+Put $U=S\setminus\pi_0$, so $|U|=15$. At $p\in\pi_0$, the four lines of $\pi_0$ contribute $12$ to $\sum_{L\ni p}(|L\cap S|-1)=27$. So the other $15$ lines through $p$ meet $S$ in exactly $2$ points, and each of them contains exactly one point of $U$; in particular no point of $U$ lies on a line of $\pi_0$.
+
+\emph{Points off the lines of $\pi_0$.} Let $y\notin S$ be a point on no line of $\pi_0$; there are $343-13-195-15=120$ of them. The lines $yp$, $p\in\pi_0$, are $13$ distinct lines, and they contain $13$ points of $U$. The remaining $2$ points of $U$ lie on one further line through $y$, which misses $\pi_0$.
+Let $a_k$ be the number of lines missing $\pi_0$ that meet $U$ in $k$ points. Such a line meets the $13$ lines of $\pi_0$ in $13$ points outside $\pi_0$, so it contains exactly $19-k-13$ points $y$. A line with $k=2$ therefore carries $4$ of the points $y$, and $4a_2=120$.
+
+\emph{Points on the lines of $\pi_0$.} At a point $x\notin\pi_0$ on a line of $\pi_0$, the lines missing $\pi_0$ cover $6$ points of $U$, an even number on each line. So $a_k=0$ for $k\ge8$.
+Counting points and pairs of $U$ gives $\sum_k k\,a_k=90$ and $\sum_k k(k-1)a_k=210$. Together with $a_2=30$, the only solution is $a_6=5$, $a_4=0$.
+
+\emph{Contradiction.} Then each point of $U$ lies on exactly two of the five $6$-lines, so the $15$ points of $U$ are intersections of distinct pairs of these lines. But there are only $\binom52=10$ such pairs.
+
+Hence $\mathrm{Stab}(S)$ has no element of order $15$. It is therefore $\mathbb{Z}_5$ or a Frobenius group $Q\rtimes\mathbb{Z}_5$, and the latter is excluded as in Theorem~\ref{abel81}.
 \end{proof}
 
 \begin{proposition}\label{imprim}
