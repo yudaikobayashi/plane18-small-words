@@ -243,6 +243,29 @@ all compatible with the congruences $A_w\equiv I_w\pmod{19}$ for every $w$ (with
 \end{enumerate}
 \end{proposition}
 
+\section{The ternary code}
+For a prime $p$, let $C_p$ be the $\mathbb{F}_p$-span of the line vectors (incidence vectors of the lines) in $\mathbb{F}_p^{N}$, where $N=n^2+n+1$. Klemm's bound gives $\dim C_p\le (N+1)/2$ whenever $p\mid n$.
+\begin{proposition}\label{rank3}
+Let $\Pi$ be a projective plane of order $n\equiv 1,2\pmod 4$ and let $p\equiv 3\pmod 4$ be a prime dividing $n$. Then $\dim C_p\le (N-1)/2$. In particular, a plane of order $18$ has $3$-rank at most $171$.
+\end{proposition}
+\begin{proof}
+Any two line vectors $l,m$ satisfy $l\cdot m=1$, including $l=m$, because $n+1\equiv1\pmod p$. Hence for $x=\sum a_l l$ and $y=\sum b_m m$ we have $x\cdot y=(\sum a_l)(\sum b_m)$.
+
+Let $E=\{\sum a_l l:\sum a_l=0\}$, the span of the differences of lines. Then $E=C_p\cap C_p^\perp$, and $\dim E=\dim C_p-1$.
+The vector $\mathbf 1=\sum_l l$ (the sum over all $N$ lines) lies in $C_p\setminus E$. It satisfies $\mathbf1\cdot\mathbf1=N\equiv1$, and $\mathbf 1\perp C_p^\perp$. So $E^\perp=C_p^\perp\oplus\langle\mathbf1\rangle$ is an orthogonal sum.
+
+Since $E$ is totally isotropic, $E^\perp/E$ is Witt equivalent to $\mathbb{F}_p^N=\langle1\rangle^N$. Therefore $W=C_p^\perp/E$ is a nondegenerate space whose Witt class is that of $\langle1\rangle^{N-1}$.
+Here $N-1=n(n+1)$, and $(N-1)/2$ is odd because $n\equiv1,2\pmod4$. As $-1$ is a non-square mod $p$, the class of $\langle1\rangle^{N-1}$ is that of the anisotropic plane $x^2+y^2$, so $W\ne0$.
+
+Finally, $\dim W=(N-\dim C_p)-(\dim C_p-1)=N+1-2\dim C_p$ is even and positive, so $\dim W\ge2$.
+\end{proof}
+\begin{remark}
+If moreover $p^2\nmid n$, then Klemm's theorem gives $C_p^\perp\subseteq C_p$, hence $\dim C_p\ge (N+1)/2$. This contradicts the proposition, recovering part of the Bruck--Ryser--Chowla theorem. The argument is in the spirit of Lander's codes from Smith normal forms; we have not found the bound $(N-1)/2$ stated in the literature.
+The bound is consistent with known planes of order $9$: $PG(2,9)$ has $3$-rank $37$ and the Hall plane has $41$, both at most $45$.
+
+For $n=18$ the proposition shows that $C_3^\perp$ is strictly larger than $E$. If the $3$-rank is exactly $171$, every word of $C_3^\perp\setminus E$ has weight $\not\equiv0\pmod 3$, whereas every word of $E$ has weight $\equiv0\pmod3$.
+\end{remark}
+
 \section{Status}
 The method used by Lam et al.\ for $n=10$ would require control of the ten unknowns $A_{20},\dots,A_{56}$ of the weight enumerator; the results above are first steps on $A_{20}$ and $A_{24}$.
 \end{document}
