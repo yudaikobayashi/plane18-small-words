@@ -32,6 +32,7 @@ Paper: [paper/small-words.pdf](paper/small-words.pdf) (source: `paper/small-word
 | `dtiling.py` | SAT model for the first half of the concurrent Latin-square condition. |
 | `gleason.py`, `congr.py`, `fpart.py`, `fpart2.py` | Weight enumerator (Gleason) and mod-p congruences under a collineation of prime order. |
 | `pg23_conic3.py` | Order-3 collineations of PG(2,3) preserving a conic (each fixes exactly one point). |
+| `odd27_s15.py` | No element of order 15 preserves an odd 27-set (weight-28 words through the extra coordinate). |
 | `diffquot.py` | Difference-count condition for hyperovals with a cyclic stabilizer of order 19. |
 
 Python 3.12 with python-sat, OR-Tools, SciPy, SymPy and NetworkX. The C++ programs build with `g++ -O2`.
