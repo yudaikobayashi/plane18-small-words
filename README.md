@@ -13,7 +13,8 @@ Paper: [paper/small-words.pdf](paper/small-words.pdf) (source: `paper/small-word
   - Exactly three 6-point lines is impossible.
   - When four 6-point lines are concurrent, the question becomes one about two orthogonal Latin squares of order 18; no solution can respect a common block partition (block size 2, 3 or 6).
   - No collineation of order 7 or 19 preserves such a set. A collineation of order 5 forces a rigid structure built from a conic of PG(2,3). An elation of order 3 forces the concurrent case.
-  - The stabilizer of such a set is a 3-group or cyclic of order 5 (no order 15, no larger group containing an element of order 5).
+  - The stabilizer of such a set is a 3-group of order at most 3^6 or cyclic of order 5.
+- **Odd sets of size 27** (weight-28 words through the extra coordinate). The stabilizer is a 3-group of order at most 3^6 or cyclic of order 5. Neither stabilizer contains an abelian subgroup of order 81 or more.
 - **Hyperoval stabilizers.**
   - The stabilizer of a hyperoval is trivial or cyclic of order 3, 5 or 19.
   - An element of order 3 in it has a determined fixed structure.

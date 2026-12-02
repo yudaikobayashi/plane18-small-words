@@ -111,6 +111,30 @@ The set $\mathrm{Fix}(\sigma)$ is $\rho$-invariant, and the only point of it tha
 But $c_i\in S$, so $|S\cap\mathrm{Fix}(\sigma)|=1\not\equiv0\pmod3$, a contradiction.
 \end{proof}
 
+\begin{theorem}\label{abel81}
+Let $X$ be an even $24$-set or an odd $27$-set. Then $\mathrm{Stab}(X)$ has no abelian subgroup of order $\ge 81$; hence its Sylow $3$-subgroups have order at most $3^6$.
+If $5$ divides $|\mathrm{Stab}(X)|$, then $\mathrm{Stab}(X)\cong\mathbb{Z}_5$.
+\end{theorem}
+\begin{proof}
+Let $E$ be an abelian $3$-group of collineations with $|E|\ge81$, and let $g\in E$ have order $3$.
+
+\emph{Every such $g$ is of flag type.} Suppose $\mathrm{Fix}(g)$ is a subplane $\pi$ (of order $3$ or $2$). Then $E$ preserves $\pi$. The elements fixing $\pi$ pointwise act semiregularly off $\pi$, so they form $\langle g\rangle$, and $E/\langle g\rangle$, an abelian group of order $\ge27$, embeds in $\mathrm{Aut}(\pi)$. This is impossible: the Sylow $3$-subgroup of $PGL(3,3)$ is non-abelian of order $27$, and $3^2\nmid|GL(3,2)|$.
+So $g$ fixes $k_g\in\{1,7,13,19\}$ points on a line $\ell_g$ and $k_g$ lines through a point $Q_g\in\ell_g$, and $E$ fixes $Q_g$ and $\ell_g$.
+
+\emph{Where $X$ lies.} Every point of $X$ has an $E$-orbit of length $\le 27<|E|$, so it lies on some $\ell_g$.
+If all $\ell_g$ coincide, $X$ lies on a line, which is absurd. Since $\mathrm{Fix}(E)\subseteq\ell_g$ for all $g$, this leaves $\mathrm{Fix}(E)=\{Q\}$ with $Q_g=Q$ for all $g$, and a set $\Lambda$ of $E$-fixed lines through $Q$.
+
+\emph{$\Lambda$ is not all $19$ lines through $Q$.} Otherwise every $g$ would be an elation with center $Q$. For each line $m\ni Q$, the elations with axis $m$ have index $\le 9$ in $E$, because $E$ acts semiregularly on $m\setminus\{Q\}$ modulo them. They also have order dividing $18$, so $|E|=81$ and each line through $Q$ is the axis of $8$ non-identity elements. That gives $152>80$ elements, a contradiction.
+
+\emph{The odd $27$-set.} A line through $Q$ outside $\Lambda$ meets $X$ at most in $Q$, so $Q\in X$. On $m\in\Lambda$, the $E$-orbits in $m\setminus\{Q\}$ have length $3$ or $9$, so $|m\cap X\setminus\{Q\}|\in\{0,6\}$. Then $6\mid 26$, a contradiction.
+
+\emph{The even $24$-set.} By the same reasoning $Q\notin X$, and $X$ is the union of four $6$-lines through $Q$. The group $E$ acts semiregularly on the $324$ lines not through $Q$. The $216$ of them that meet $X$ form a union of $E$-orbits, but $|E|\nmid216$, a contradiction.
+
+\emph{Sylow $3$-subgroups.} A group of order $3^n$ has an abelian subgroup of order $3^m$ with $m(m+1)/2\ge n$, so $n\le 6$.
+
+\emph{The case $5\mid|\mathrm{Stab}(X)|$.} For $S$ this is Theorem~\ref{stabS5}. For $T$, the computer check following Proposition~ef{w28} excludes elements of order $15$, so $G=\mathrm{Stab}(T)$ is $\mathbb{Z}_5$ or a Frobenius group $Q\rtimes\mathbb{Z}_5$. In the second case, $\mathbb{Z}_5$ acts fixed-point-freely on the center $Z(Q)$, so $|Z(Q)|\equiv1\pmod5$ and $|Z(Q)|\ge81$, which is excluded.
+\end{proof}
+
 \begin{proposition}\label{imprim}
 In the concurrent case of Proposition~\ref{net} ($n=18$, $m=6$) there is no solution in which the rows, the columns and the symbols of $L$ and of $M$ are partitioned into blocks of a common size $d\in\{2,3,6\}$,
 with $R,C,X,Y$ unions of blocks and both $L$ and $M$ mapping pairs of blocks to blocks.
