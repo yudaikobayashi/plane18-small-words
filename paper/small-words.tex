@@ -157,6 +157,12 @@ Counting points and pairs of $U$ gives $\sum_k k\,a_k=90$ and $\sum_k k(k-1)a_k=
 Hence $\mathrm{Stab}(S)$ has no element of order $15$. It is therefore $\mathbb{Z}_5$ or a Frobenius group $Q\rtimes\mathbb{Z}_5$, and the latter is excluded as in Theorem~\ref{abel81}.
 \end{proof}
 
+\begin{remark}
+No element of order $21$ preserves an even $28$-set. If $\tau$ (order $7$, fixed-point-free) and $\sigma$ (order $3$) commute, then $\mathrm{Fix}(\sigma)$ is $\tau$-invariant, so it consists of $7$ points forming one $\tau$-orbit, and $|S\cap\mathrm{Fix}(\sigma)|\equiv 1\pmod 3$ forces $\mathrm{Fix}(\sigma)\subseteq S$. Since $\tau$ fixes no line, $\mathrm{Fix}(\sigma)$ is not contained in a line, so it is a Fano subplane $F$.
+Each line of $F$ meets $S$ in $3$ points of $F$ plus a union of $\sigma$-orbits, and in an even number $\le 10$ of points; so it meets $S$ in exactly $6$ points. The seven lines of $F$ then account for all $21$ points of $S\setminus F$.
+Take $p\in F$. The three lines of $F$ through $p$ contain $9$ of these $21$ points. Each of the other $16$ lines through $p$ meets $S$ in an even number of points including $p$, so it contains at least one point of $S\setminus F$. That needs at least $16$ points, but only $12$ remain.
+\end{remark}
+
 \begin{proposition}\label{imprim}
 In the concurrent case of Proposition~\ref{net} ($n=18$, $m=6$) there is no solution in which the rows, the columns and the symbols of $L$ and of $M$ are partitioned into blocks of a common size $d\in\{2,3,6\}$,
 with $R,C,X,Y$ unions of blocks and both $L$ and $M$ mapping pairs of blocks to blocks.
