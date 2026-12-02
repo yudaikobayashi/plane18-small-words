@@ -310,6 +310,13 @@ The bound is consistent with known planes of order $9$: $PG(2,9)$ has $3$-rank $
 For $n=18$ the proposition shows that $C_3^\perp$ is strictly larger than $E$. If the $3$-rank is exactly $171$, every word of $C_3^\perp\setminus E$ has weight $\not\equiv0\pmod 3$, whereas every word of $E$ has weight $\equiv0\pmod3$.
 \end{remark}
 
+\begin{remark}
+For $w\in C_3^\perp$ with entries in $\{0,\pm1\}$, the weight satisfies $\mathrm{wt}(w)\equiv w\cdot w=Q(w+E)\pmod3$, where $Q$ is the quadratic form on $W$. Since $W$ has the class of $x^2+y^2$, words of weight $\equiv1$ and $\equiv2\pmod 3$ both exist in $C_3^\perp$.
+
+Call a set $X$ of points a \emph{$1$-set} if it meets every line in $\equiv1\pmod3$ points. Then $\chi_X-l\in C_3^\perp$ for every line $l$, and $Q(\chi_X-l)\equiv|X|-1\equiv0\pmod 3$.
+Consequently, if the $3$-rank equals $171$, then $W$ is an anisotropic plane, so $\chi_X-l\in E$, and hence $\chi_X\in C_3$ for every $1$-set $X$. Equivalently, a $1$-set outside $C_3$ forces $\mathrm{rank}_3\le170$.
+\end{remark}
+
 \section{Status}
 For a hyperoval with stabilizer $\mathbb{Z}_{19}$, the orbit matrix exists. This is the $17\times17$ nonnegative integer matrix $B$ with $BB^T=18I+18J$ that contains the row $2^90^8$ of the hyperoval orbit. An orderly search finds such matrices within seconds, so this case is not excluded at the level of orbit matrices; the obstruction, if any, lies in lifting $B$ to $\mathbb{Z}_{19}$.
 The method used by Lam et al.\ for $n=10$ would require control of the ten unknowns $A_{20},\dots,A_{56}$ of the weight enumerator; the results above are first steps on $A_{20}$ and $A_{24}$.
