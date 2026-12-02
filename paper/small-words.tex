@@ -317,6 +317,22 @@ Call a set $X$ of points a \emph{$1$-set} if it meets every line in $\equiv1\pmo
 Consequently, if the $3$-rank equals $171$, then $W$ is an anisotropic plane, so $\chi_X-l\in E$, and hence $\chi_X\in C_3$ for every $1$-set $X$. Equivalently, a $1$-set outside $C_3$ forces $\mathrm{rank}_3\le170$.
 \end{remark}
 
+\begin{proposition}\label{c3dual}
+For $n=18$, every nonzero word of $C_3^\perp$ has weight at least $26$, and there are no words of weight $27$. A word of weight $26$ consists of two disjoint $13$-sets $S_+$ and $S_-$ carrying the entries $+1$ and $-1$. Each line meets $S_+\cup S_-$ in one of the patterns $(0,0)$, $(1,1)$, $(3,0)$ or $(0,3)$. In particular, $S_+$ and $S_-$ each carry the structure of a Steiner triple system $STS(13)$, whose blocks are the $3$-point lines.
+\end{proposition}
+\begin{proof}
+Let $w$ have $a$ entries $+1$ and $b$ entries $-1$, with $s=a+b$.
+
+\emph{Local cost.} Take a point $P$ with $w_P=+1$, and a line $l$ through $P$ containing $j$ further $+$ and $m$ points $-$. The line condition gives $1+j-m\equiv0\pmod 3$. Checking residues shows that the cost $j+m$ satisfies $j+m\ge1+j/2$, with equality only for $(j,m)\in\{(0,1),(2,0)\}$. Summing over the $19$ lines through $P$ gives $s-1\ge19+(a-1)/2$; the same argument at a $-$ point gives $s-1\ge19+(b-1)/2$.
+
+\emph{The bound $26$.} If $b=0$, then every line through $P$ carries at least two further $+$, so $s\ge39$. Otherwise adding the two inequalities gives $s\ge26$.
+
+\emph{Weight $26$.} Equality holds everywhere, which forces $a=b=13$ and the stated patterns.
+
+\emph{Weight $27$.} Here $a\equiv b\pmod3$ because $\mathbf1\in C_3$, and $a,b\le15$ by the inequalities, so we may take $(a,b)=(15,12)$. Equality holds at the $+$ points, so every line through a $+$ point is of type $(1,1)$ or $(3,0)$.
+Hence a $-$ point $Q$ lies on $15$ lines of type $(1,1)$, and its other four lines carry the remaining $11$ points $-$ in groups of $2,2,2,5$. The $6$-point lines of $S_-$ therefore partition $S_-$ into two lines $\ell_1,\ell_2$. But a line of type $(0,3)$ meets $\ell_1\cup\ell_2$ in at most $2$ points, a contradiction.
+\end{proof}
+
 \section{Status}
 For a hyperoval with stabilizer $\mathbb{Z}_{19}$, the orbit matrix exists. This is the $17\times17$ nonnegative integer matrix $B$ with $BB^T=18I+18J$ that contains the row $2^90^8$ of the hyperoval orbit. An orderly search finds such matrices within seconds, so this case is not excluded at the level of orbit matrices; the obstruction, if any, lies in lifting $B$ to $\mathbb{Z}_{19}$.
 The method used by Lam et al.\ for $n=10$ would require control of the ten unknowns $A_{20},\dots,A_{56}$ of the weight enumerator; the results above are first steps on $A_{20}$ and $A_{24}$.
