@@ -163,6 +163,21 @@ Each line of $F$ meets $S$ in $3$ points of $F$ plus a union of $\sigma$-orbits,
 Take $p\in F$. The three lines of $F$ through $p$ contain $9$ of these $21$ points. Each of the other $16$ lines through $p$ meets $S$ in an even number of points including $p$, so it contains at least one point of $S\setminus F$. That needs at least $16$ points, but only $12$ remain.
 \end{remark}
 
+\begin{theorem}\label{gen81}
+Let $X$ be a codeword of $\widehat C$ of weight $w$ with $20<w<56$. Unless $w=36$ and $X$ is an even set, $\mathrm{Stab}(X)$ has no abelian subgroup of order $\ge81$.
+\end{theorem}
+\begin{proof}
+Let $X$ also denote the point set of the word, so $|X|\in\{w,w-1\}$ and $19<|X|<81$. Let $E\le\mathrm{Stab}(X)$ be abelian of order $\ge81$. Every point of $X$ has an orbit shorter than $|E|$.
+
+As in the proof of Theorem~\ref{abel81}, every element of order $3$ is of flag type, $X\subseteq\bigcup_g\ell_g$, and $\mathrm{Fix}(E)=\{Q\}$. Moreover, every element of $E$ fixes only lines through $Q$, and not all $19$ lines through $Q$ are fixed.
+
+A line through $Q$ that is not fixed meets $X$ at most in $Q$. Hence $Q\in X$ exactly when $X$ is an odd set.
+
+The group $E$ acts semiregularly on the $324$ lines not through $Q$, so $|E|=81$ and these lines form $4$ orbits. Lines in one orbit meet $X$ in the same number of points. Therefore $81$ divides $\sum_{L\not\ni Q}|L\cap X|=18\,|X\setminus\{Q\}|$, that is, $9$ divides $|X\setminus\{Q\}|$.
+
+For an even set, $|X\setminus\{Q\}|=w$, and $9\mid w$ only for $w=36$. For an odd set, $|X\setminus\{Q\}|=w-2$, and $9\mid w-2$ only for $w\in\{20,56\}$.
+\end{proof}
+
 \begin{proposition}\label{imprim}
 In the concurrent case of Proposition~\ref{net} ($n=18$, $m=6$) there is no solution in which the rows, the columns and the symbols of $L$ and of $M$ are partitioned into blocks of a common size $d\in\{2,3,6\}$,
 with $R,C,X,Y$ unions of blocks and both $L$ and $M$ mapping pairs of blocks to blocks.
