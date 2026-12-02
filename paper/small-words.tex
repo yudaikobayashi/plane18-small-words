@@ -163,6 +163,14 @@ Each line of $F$ meets $S$ in $3$ points of $F$ plus a union of $\sigma$-orbits,
 Take $p\in F$. The three lines of $F$ through $p$ contain $9$ of these $21$ points. Each of the other $16$ lines through $p$ meets $S$ in an even number of points including $p$, so it contains at least one point of $S\setminus F$. That needs at least $16$ points, but only $12$ remain.
 \end{remark}
 
+\begin{remark}
+Let $\tau$ be a collineation of order $7$ preserving an even $28$-set $S$. Each line meets each $\tau$-orbit of points in a pattern $\{3,1^{16}\}$ or $\{2^3,1^{13}\}$, because $\sum a=19$ and $\sum a^2=25$. Hence every line meets $S$ in at most $6$ points, and $(x_4,x_6)\in\{(28,0),(7,7)\}$.
+
+A group of order $49$ acts semiregularly on points, so it cannot preserve $S$.
+
+If $7$ divides $|\mathrm{Stab}(S)|$, then $\mathrm{Stab}(S)$ is $\mathbb{Z}_7$ or $\mathbb{Z}_7\rtimes\mathbb{Z}_3$. Suppose instead that a Sylow $7$-subgroup $P$ is not normal. Then it has $3^6$ conjugates and is self-normalizing, so Burnside's transfer theorem gives a normal complement $K$ of order $3^6$ on which $\tau$ acts fixed-point-freely. Then $\tau$ also acts fixed-point-freely on $K/\Phi(K)$, which forces $\dim K/\Phi(K)\equiv0\pmod6$. So $K$ is elementary abelian of order $3^6$, contradicting Proposition~\ref{s28}.
+\end{remark}
+
 \begin{theorem}\label{gen81}
 Let $X$ be a codeword of $\widehat C$ of weight $w$ with $20<w<56$. Unless $w=36$ and $X$ is an even set, $\mathrm{Stab}(X)$ has no abelian subgroup of order $\ge81$.
 \end{theorem}
