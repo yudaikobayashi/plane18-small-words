@@ -11,7 +11,7 @@ Paper: [paper/small-words.pdf](paper/small-words.pdf) (source: `paper/small-word
 - **Even sets of size 24.**
   - Local structure: lines meet the set in 0, 2, 4 or 6 points, and the 4-point lines form a 4-regular graph.
   - Exactly three 6-point lines is impossible.
-  - When four 6-point lines are concurrent, the question becomes one about two orthogonal Latin squares of order 18; no solution can respect a common block partition (block size 2, 3 or 6).
+  - When four 6-point lines are concurrent, the question becomes one about two orthogonal Latin squares of order 18; no solution can respect a common block partition (block size 2, 3 or 6). Solutions do exist for n = 18 (`code/net18_solution.txt`, checked by `code/check_net18.py`), so this case needs the rest of the plane.
   - No collineation of order 7 or 19 preserves such a set. A collineation of order 5 forces a rigid structure built from a conic of PG(2,3). An elation of order 3 forces the concurrent case.
   - The stabilizer of such a set is a 3-group of order at most 3^6 or cyclic of order 5.
 - **Even sets of size 28.** No abelian subgroup of order 81 or more stabilizes one. If 5 divides the order of the stabilizer, the stabilizer is cyclic of order 5. Along the way: no even 28-set contains a subplane of order 3 whose lines meet the set only in the subplane.
