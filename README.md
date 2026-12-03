@@ -24,6 +24,7 @@ Paper: [paper/small-words.pdf](paper/small-words.pdf) (source: `paper/small-word
 - **Large abelian 3-groups.** For every codeword of weight 24 to 52 (except even sets of size 36), no abelian group of order 81 or more stabilizes it.
 - **Ternary code.** A projective plane of order n ≡ 1, 2 (mod 4) has p-rank at most (N−1)/2 for every prime p ≡ 3 (mod 4) dividing n (Witt-class argument; Klemm's general bound is (N+1)/2). For order 18 the 3-rank is at most 171, so the dual ternary code is strictly larger than the span of line differences.
 - **Collineations and the ternary code.** A plane of order 18 admits no collineation group of order 343 (including the non-abelian Singer groups); a collineation of order 7 forces 3-rank at most 169. Proof via the action on W = C3^⊥/E and its Witt class (`code/ternary/`).
+- **Order 19 and the 3-rank.** A collineation of order 19 forces 3-rank ≡ 6, 7, 8 or 9 (mod 18): the 17×17 quotient matrix has 3-rank at least 4, shown by an exhaustive search over point/line multiplicities in PG(2,3) and confirmed by an independent CP-SAT model (`code/order19/`).
 - **Fixed subcodes.** Under a collineation of order 19 the fixed subcode has 26 possible split weight enumerators, all consistent with the mod-19 congruences; such a collineation preserves at most one hyperoval. Order 7 is likewise not excluded by these conditions.
 
 ## Code (`code/`)
