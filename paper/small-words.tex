@@ -36,7 +36,7 @@ In particular two hyperovals meet in an even number $k\le (n+2)/2$ of points. If
 and the lines meeting each of the three pairwise intersections in one point define a Latin square of order $(n+2)/2$.
 \end{lemma}
 \begin{proof}
-$(S,0)$ is orthogonal to every extended line, so it lies in $\hat C^\perp=\hat C$, which is doubly-even and self-orthogonal.
+$(S,0)$ is orthogonal to every extended line, so it lies in $\hat C^\perp=\hat C$, which is doubly-even and self-orthogonal. An elementary count also gives this: with $m_l=|l\cap S|$ even, $m_l(m_l-2)\equiv0\pmod8$, and summing over lines gives $|S|(|S|-n-2)\equiv0\pmod8$; as $|S|$ is even and $4\mid n+2$, this forces $4\mid|S|$, and applying it to $S\triangle T$ gives $|S\cap T|$ even. (This proof is formalized in Lean, together with Theorem~\ref{odd}, Propositions~\ref{w29} and~\ref{w30-32} (the latter assuming Tarry's theorem), and the local structure in Proposition~\ref{w24}.)
 For hyperovals $H_1,H_2$, the set $H_1\triangle H_2$ is even of size $2(n+2)-2k\ge n+2$. In the extremal case put $A=H_1\cap H_2$,
 $B=H_1\setminus H_2$, $C=H_2\setminus H_1$. A line meets $(A,B,C)$ in $(0,0,0)$, in two points of one part, or in $(1,1,1)$, and the lines of the last type
 give a map $A\times B\to C$ that is a Latin square.
