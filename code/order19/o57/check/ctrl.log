@@ -1,0 +1,5 @@
+PG(2,4) e=1 k=2 ord(t)=4 fixed rows=1 col orbits=[1, 2] true-S satisfies=True free=SAT vars=46 clauses=129
+PG(2,4) e=2 k=4 ord(t)=2 fixed rows=3 col orbits=[1, 1, 1] true-S satisfies=True free=SAT vars=1035 clauses=2421
+PG(2,16) e=1 k=2 ord(t)=8 fixed rows=1 col orbits=[1, 4, 4, 4, 2] true-S satisfies=True free=SAT vars=87569 clauses=241333
+PG(2,16) e=2 k=4 ord(t)=4 fixed rows=3 col orbits=[1, 2, 2, 2, 2, 2, 2, 1, 1] true-S satisfies=True free=SAT vars=473586 clauses=2804742
+PG(2,16) e=4 k=16 ord(t)=2 fixed rows=15 col orbits=[1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1] true-S satisfies=True free=SAT vars=6213060 clauses=91486380
