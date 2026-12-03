@@ -243,7 +243,7 @@ Let $H$ be a hyperoval of a plane of order $18$. Then $|\mathrm{Stab}(H)|\in\{1,
 An element of order $3$ in $\mathrm{Stab}(H)$ fixes exactly $7$ points, all on a secant $ab$ with $a,b\in H$, and exactly $7$ lines, all through a point $Q\in ab\setminus H$; the six fixed lines other than $ab$ are passants.
 \end{theorem}
 \begin{proof}[Sketch]
-By Hughes there are no involutions, and from earlier work $|\mathrm{Aut}\,\Pi|=3^a m$ with $m\in\{1,5,7,19,49,343\}$; elements of order $7$ are fixed-point-free and cannot preserve $20$ points.
+By Hughes there are no involutions, and from earlier work $|\mathrm{Aut}\,\Pi|=3^a m$ with $m\in\{1,5,7,19,49\}$ (Proposition~\ref{w7}); elements of order $7$ are fixed-point-free and cannot preserve $20$ points.
 An element of order $3$ fixes a substructure meeting $H$ in an arc of at most $4$ points, and the number of fixed points on $H$ is $\equiv 20\pmod 3$, hence exactly $2$.
 A fixed line through $a$ is a secant whose two points of $H$ cannot be swapped by an element of order $3$, so it must be $ab$; the same holds for $b$.
 By the classification of fixed structures of elements of order $3$ in a plane of order $18$ (a subplane of order $2$ or $3$, or a flag type: $k$ fixed points on a line $\ell$ and $k$ fixed lines through a point $Q\in\ell$, $k\in\{1,7,13,19\}$),
@@ -317,6 +317,27 @@ For $w\in C_3^\perp$ with entries in $\{0,\pm1\}$, the weight satisfies $\mathrm
 Call a set $X$ of points a \emph{$1$-set} if it meets every line in $\equiv1\pmod3$ points. Then $\chi_X-l\in C_3^\perp$ for every line $l$, and $Q(\chi_X-l)\equiv|X|-1\equiv0\pmod 3$.
 Consequently, if the $3$-rank equals $171$, then $W$ is an anisotropic plane, so $\chi_X-l\in E$, and hence $\chi_X\in C_3$ for every $1$-set $X$. Equivalently, a $1$-set outside $C_3$ forces $\mathrm{rank}_3\le170$.
 \end{remark}
+
+\subsection{Collineations acting on $W$}
+Let $K$ be a group of collineations of order prime to $3$, with $k$ point orbits, all of size $\not\equiv0\pmod3$. Averaging over $K$ is an orthogonal projection, so taking fixed points commutes with the constructions above. Let $c=\mathrm{rank}_3 B$, where $B$ is the orbit matrix (line orbits $\times$ point orbits, entries $|l\cap O|$). Then $C^K$ is the row space of $B$, $E^K$ has codimension $1$ in it, and
+\[
+\dim W^K=k+1-2c,\qquad [W^K]=[\mathrm{diag}(|O_1|,\dots,|O_k|)]-[\langle1\rangle]
+\]
+in the Witt group $W(\mathbb F_3)\cong\mathbb Z/4$ (the proof of Proposition~\ref{rank3} run inside the fixed space). Moreover $W=W^K\perp W_K$, where $W_K$ is the sum of the nontrivial isotypic components. If every line met every orbit in a constant number of points mod $3$, then summing over lines would make the constant $\equiv1$; for $|K|=7$ this would need $49$ points on a line. So $c\ge2$ when $|K|=7$ (Lemma: orders $7$ act fixed-point-freely).
+
+\begin{proposition}\label{w7}
+Let $\Pi$ have order $18$.
+\begin{enumerate}
+\item If $\Pi$ admits a collineation of order $7$, then $\mathrm{rank}_3\le169$.
+\item $\Pi$ admits no collineation group of order $343$.
+\end{enumerate}
+\end{proposition}
+\begin{proof}
+(1) Let $\tau$ have order $7$. It has $49$ point orbits of size $7\equiv1$, so $[W^\tau]=49-1\equiv0$, whereas $[W]=2$. Hence $[W_\tau]=2$. Since $3$ has order $6$ mod $7$, the only nontrivial irreducible $\mathbb F_3\langle\tau\rangle$-module is the $6$-dimensional module $M$. Its invariant forms are hermitian forms over $\mathbb F_{3^6}$ (as $3^3\equiv-1\pmod7$), which are determined by dimension; so $[W_\tau]=2j$, where $j$ is the multiplicity of $M$, using $[M]=[\mathbb F_3\langle\tau\rangle]-[\langle1\rangle]=6\equiv2$. Thus $j$ is odd, $\dim W\ge6$, and $\dim C_3=(344-\dim W)/2\le169$.
+
+(2) A group $H$ of order $343$ acts regularly on points, since elements of order $7$ are fixed-point-free. For each subgroup $T$ of order $7$, part (1) applied to $T$ says that the multiplicity $j_T$ of the nontrivial irreducible $T$-module in $W$ is odd. Abelian $H$ is excluded by the known non-existence of abelian planar difference sets of order $18$; the same parity count also excludes it. Let $H$ be extraspecial of order $7^3$ with centre $Z$. The $\mathbb F_3H$-irreducibles in $W$ are the eight $6$-dimensional modules $L_1,\dots,L_8$ coming from the order-$7$ subgroups of $(H/Z)^\vee$, with multiplicities $j_1,\dots,j_8$, and one $42$-dimensional faithful module. Restricted to a non-central $T$, the faithful module is a sum of $6$ regular modules, and $L_i$ is trivial on $T$ exactly when $TZ=\ker L_i$. So $j_T\equiv\sum_{i\ne i(T)}j_i\pmod2$ is odd for every $i(T)$, which forces every $j_i$ to be odd. Then $\dim W^Z\ge 6\sum j_i\ge48$. But $Z$ has $49$ point orbits, so $\dim W^Z=50-2c_Z\le46$.
+\end{proof}
+The ingredients were checked numerically on $PG(2,9)$, $PG(2,27)$ and the Hughes plane of order $9$, for elements and subgroups of orders $2,4,5,7,8,13,91,757$; e.g.\ an element of order $7$ in $PG(2,9)$ has $j=3$ (\texttt{agents/ternary\_W.md}). We have not found the exclusion of non-abelian Singer groups of order $343$ in the literature. It removes the case $m=343$ from the list $m\in\{1,5,7,19,49,343\}$.
 
 The first two statements of the next proposition are the case $n=18$ of known results: the bound $d(C_p^\perp)\ge 4n/3+2$ is due to Sachar, and the description of the case of equality is due to Bagchi and Inamdar (J.~Combin.\ Theory Ser.~A, 2002). The analogue for $n=9$ (a pair of Fano subplanes, weight $14$) is realized in the Hughes plane of order $9$ (Key--de Resmini), so local arguments valid for $n=9$ cannot exclude weight $26$ for $n=18$. The non-existence of weight $27$ appears to be new.
 \begin{proposition}\label{c3dual}
