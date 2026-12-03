@@ -397,6 +397,33 @@ Hence a $-$ point $Q$ lies on $15$ lines of type $(1,1)$, and its other four lin
 Let $w$ be a word of weight $26$ in $C_3^\perp$, with $\pm1$ parts $S_+$, $S_-$. Its stabilizer in $\mathrm{Aut}\,\Pi$ has order $1$ or $3$. Indeed, no collineation maps $w$ to $-w$, since such an element would have even order. So the stabilizer of $\langle w\rangle$ preserves $S_+$ and $S_-$. A collineation fixing $S_+$ pointwise fixes a quadrangle, hence a subplane. By Bruck's theorem ($18<4^2+4$) this subplane has order at most $3$, so at most $13$ points, and it would have to equal $S_+$. But lines of $PG(2,3)$ have $4$ points, while lines meet $S_+$ in $0$, $1$ or $3$ points. Hence the stabilizer acts faithfully on the $STS(13)$ on $S_+$, whose automorphism group has order $39$ or $6$. As $13$ and $2$ do not divide $|\mathrm{Aut}\,\Pi|$, the order is $1$ or $3$. In particular no collineation of order $5$, $7$ or $19$ fixes a weight-$26$ word. An element $g$ of order $3$ fixing $w$ is of flag type with $7$ or $13$ fixed points. Indeed, $g$ fixes exactly one point $P_\pm$ of $S_\pm$, since a fixed set in $STS(13)$ is a subsystem of order $1$ or $3$, or everything. No block through $P_+$ is fixed, and exactly two of the other $20$ blocks are fixed, as $20-f\equiv0\pmod3$ and $f\le4$. So the only fixed line through $P_+$ is $\ell=P_+P_-$. This excludes the subplane type and, since there are two fixed points, the type with one fixed point. So $g$ has a centre $Q$ and axis $\ell$, and the four fixed block lines pass through $Q\notin S$. Through $Q$ there are $\alpha\equiv2\pmod 3$ lines of type $(3,0)$, and $\alpha\le4$, so $\alpha=2$. The same holds for $(0,3)$. That leaves $7$ lines of type $(1,1)$, of which only $\ell$ is fixed, and $8$ lines of type $(0,0)$, of which $t\equiv2\pmod3$ are fixed. So $g$ fixes $5+t\in\{7,10,13\}$ lines, and hence $7$ or $13$. These two cases are undecided (\texttt{agents/w26\_sym.md}).
 \end{remark}
 
+\begin{proposition}\label{w29}
+For $n=18$, $C_3^\perp$ has no word of weight $29$.
+\end{proposition}
+\begin{proof}
+Let $w$ have $a$ entries $+1$ (the set $S_+$) and $b$ entries $-1$ ($S_-$), $a+b=29$. A line of type $(u,v)=(|l\cap S_+|,|l\cap S_-|)$ has $u\equiv v\pmod3$, and $a\equiv b$ since the all-one vector lies in $C_3$; so $a\equiv1\pmod3$. For $P\in S_+$ put $e(l)=(u+2v-3)/2$ for the lines $l\ni P$. Summing over the $19$ lines through $P$ gives $\sum e(l)=(a+2b-39)/2$. On lines through $P$, $e=0$ exactly for types $(1,1)$ and $(3,0)$, $e=3/2$ for $(2,2)$, $(4,1)$, $(6,0)$, and $e\ge3$ otherwise. Hence $b\ge10$, and symmetrically $a\ge10$, so $\{a,b\}=\{19,10\}$ or $\{16,13\}$; replacing $w$ by $-w$ we may take $a>b$.
+
+If $(a,b)=(19,10)$, every line through a point of $S_+$ has type $(1,1)$ or $(3,0)$. For $Q\in S_-$, the $19$ lines $QP$, $P\in S_+$, are then of type $(1,1)$ and distinct, so they exhaust the pencil of $Q$ and $b=1$, a contradiction.
+
+Let $(a,b)=(16,13)$. Each $P\in S_+$ lies on exactly one \emph{defect} line, of type $(2,2)$, $(4,1)$ or $(6,0)$, and its other lines are of type $(1,1)$ or $(3,0)$. Counting gives $11$, $12$, $13$ lines of type $(1,1)$ through $P$ according to the type of its defect line. For $Q\in S_-$, the lines through $Q$ meeting $S_+$ have type $(1,1)$, $(2,2)$ or $(4,1)$, and the others $(0,3)$, $(0,6)$ or $(0,9)$. Solving $\sum u=16$, $\sum(v-1)=12$ over $19$ lines gives five pencils:
+$T_1$: one $(4,1)$, six $(0,3)$, twelve $(1,1)$;
+$T_2$: one $(0,9)$, two $(0,3)$, sixteen $(1,1)$;
+$T_3$: two $(2,2)$, five $(0,3)$, twelve $(1,1)$;
+$T_4$: one $(0,6)$, one $(2,2)$, three $(0,3)$, fourteen $(1,1)$;
+$T_5$: two $(0,6)$, one $(0,3)$, sixteen $(1,1)$.
+Write $T_i$ also for the number of such points.
+\begin{itemize}
+\item There is no $(0,9)$-line $m$: a point $R\in S_-\setminus m$ would need $9$ lines through $R$ with at least two points of $S_-$, but every pencil has at most $7$.
+\item There is at most one $(6,0)$-line: if $l_1,l_2$ are two, a point $P\in l_1\cap S_+$ is joined to the $6$ points of $l_2\cap S_+$ by $6$ lines of type $(3,0)$, but $P$ lies on only $5$ of them.
+\end{itemize}
+Let $p_{22},p_{41},p_{60}$ be the numbers of points of $S_+$ whose defect line has the given type. Then $p_{22}+p_{41}+p_{60}=16$, $p_{41}=4T_1$, $p_{60}\in\{0,6\}$. Count the incident pairs $(P,Q)$, $P\in S_+$, $Q\in S_-$, on $(1,1)$-lines in two ways:
+$11p_{22}+12p_{41}+13p_{60}=12T_1+12T_3+14T_4+16T_5$. Since $T_4+2T_5=6\,\#(0,6)$ and $T_1+T_3+T_4+T_5=13$, this becomes $6\,\#(0,6)=10+2T_1+p_{60}$. So $T_1\equiv1\pmod3$, i.e.\ $T_1\in\{1,4\}$.
+If $T_1=4$ or $p_{60}=6$, there are three $(0,6)$-lines and $T_5\ge6$; but the $T_5$ points are pairwise intersections of three lines, so $T_5\le3$.
+Hence $T_1=1$, $p_{60}=0$, there are six $(2,2)$-lines and two $(0,6)$-lines $m_1,m_2$, and $T_5\le1$, so $T_4=12-2T_5\ge10$. Take $R\in m_1$ of type $T_4$. Its three $(0,3)$-lines meet $m_1$ only in $R$ and $m_2$ in at most one point, so each contains a point of $S_-$ outside $m_1\cup m_2$, and these three points are distinct. But $|S_-\setminus(m_1\cup m_2)|\le13-11=2$.
+\end{proof}
+\begin{remark}
+Thus the weights $\equiv2\pmod3$ in $C_3^\perp$ are $26$ or at least $32$. The weights $28$, $30$, $31$ cannot be excluded by the induced linear space on the support alone: a CP-SAT model of the traces of lines finds solutions (\texttt{code/ternary/trace2.py}). For the $3$-rank, the general bound $\mathrm{rank}_p\ge n^{3/2}+1$ of Bruen--Ott and de Caen--Godsil--Royle gives $78\le\mathrm{rank}_3\le171$.
+\end{remark}
 \section{Status}
 For a hyperoval with stabilizer $\mathbb{Z}_{19}$, the orbit matrix exists. This is the $17\times17$ nonnegative integer matrix $B$ with $BB^T=18I+18J$ that contains the row $2^90^8$ of the hyperoval orbit. An orderly search finds such matrices within seconds, so this case is not excluded at the level of orbit matrices; the obstruction, if any, lies in lifting $B$ to $\mathbb{Z}_{19}$.
 The method used by Lam et al.\ \cite{LTS89} for $n=10$ would require control of the ten unknowns $A_{20},\dots,A_{56}$ of the weight enumerator; the results above are first steps on $A_{20}$ and $A_{24}$.
