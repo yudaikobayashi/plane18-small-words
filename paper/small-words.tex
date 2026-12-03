@@ -356,6 +356,10 @@ Let $w$ have $a$ entries $+1$ and $b$ entries $-1$, with $s=a+b$.
 Hence a $-$ point $Q$ lies on $15$ lines of type $(1,1)$, and its other four lines carry the remaining $11$ points $-$ in groups of $2,2,2,5$. The $6$-point lines of $S_-$ therefore partition $S_-$ into two lines $\ell_1,\ell_2$. But a line of type $(0,3)$ meets $\ell_1\cup\ell_2$ in at most $2$ points, a contradiction.
 \end{proof}
 
+\begin{remark}
+Let $w$ be a word of weight $26$ in $C_3^\perp$, with $\pm1$ parts $S_+$, $S_-$. Its stabilizer in $\mathrm{Aut}\,\Pi$ has order $1$ or $3$. Indeed, no collineation maps $w$ to $-w$, since such an element would have even order. So the stabilizer of $\langle w\rangle$ preserves $S_+$ and $S_-$. A collineation fixing $S_+$ pointwise fixes a quadrangle, hence a subplane. By Bruck's theorem ($18<4^2+4$) this subplane has order at most $3$, so at most $13$ points, and it would have to equal $S_+$. But lines of $PG(2,3)$ have $4$ points, while lines meet $S_+$ in $0$, $1$ or $3$ points. Hence the stabilizer acts faithfully on the $STS(13)$ on $S_+$, whose automorphism group has order $39$ or $6$. As $13$ and $2$ do not divide $|\mathrm{Aut}\,\Pi|$, the order is $1$ or $3$. In particular no collineation of order $5$, $7$ or $19$ fixes a weight-$26$ word. A further analysis (\texttt{agents/w26\_sym.md}) shows that an element of order $3$ fixing $w$ is of flag type with $7$ or $13$ fixed points; these two cases are undecided.
+\end{remark}
+
 \section{Status}
 For a hyperoval with stabilizer $\mathbb{Z}_{19}$, the orbit matrix exists. This is the $17\times17$ nonnegative integer matrix $B$ with $BB^T=18I+18J$ that contains the row $2^90^8$ of the hyperoval orbit. An orderly search finds such matrices within seconds, so this case is not excluded at the level of orbit matrices; the obstruction, if any, lies in lifting $B$ to $\mathbb{Z}_{19}$.
 The method used by Lam et al.\ for $n=10$ would require control of the ten unknowns $A_{20},\dots,A_{56}$ of the weight enumerator; the results above are first steps on $A_{20}$ and $A_{24}$.
