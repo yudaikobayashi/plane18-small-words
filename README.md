@@ -6,7 +6,7 @@ Paper: [paper/small-words.pdf](paper/small-words.pdf) (source: `paper/small-word
 
 ## Results
 
-- **Odd sets.** No projective plane of order n > 16 contains a set of n+5 points meeting every line in an odd number of points. The bound is sharp: for n = 16 such sets are exactly the subplanes of order 4. For n = 18 this means every weight-24 codeword is an even set.
+- **Odd sets.** Every weight-24 codeword is an even set: an odd set of size n+5 would be a blocking set without lines, which Bruen's bound (n+√n+1) excludes for n > 16. This is a direct consequence of Bruen (1970); the paper also gives a counting proof.
 - **Even sets.** Even sets have size divisible by 4. Two hyperovals meet in an even number of points, at most 10.
 - **Even sets of size 24.**
   - Local structure: lines meet the set in 0, 2, 4 or 6 points, and the 4-point lines form a 4-regular graph.
@@ -22,7 +22,7 @@ Paper: [paper/small-words.pdf](paper/small-words.pdf) (source: `paper/small-word
   - The order-19 case uses an exhaustive computer search. It rules out the multiplier groups of order 3 and 9; both cases were checked by two independent programs (`s19_3.txt`, `wcheck_19_7.log`).
 
 - **Large abelian 3-groups.** For every codeword of weight 24 to 52 (except even sets of size 36), no abelian group of order 81 or more stabilizes it.
-- **Ternary code.** A projective plane of order n ≡ 1, 2 (mod 4) has p-rank at most (N−1)/2 for every prime p ≡ 3 (mod 4) dividing n (Witt-class argument; Klemm's general bound is (N+1)/2). For order 18 the 3-rank is at most 171, so the dual ternary code is strictly larger than the span of line differences.
+- **Ternary code.** A projective plane of order n ≡ 1, 2 (mod 4) has p-rank at most (N−1)/2 for every prime p ≡ 3 (mod 4) dividing n, one less than Klemm's bound (N+1)/2. This is a direct corollary of known facts (Witt's theorem; the case p ∥ n is due to Assmus–Maher and Dougherty); we have not seen the case p² | n stated. For order 18 the 3-rank is at most 171, so the dual ternary code is strictly larger than the span of line differences.
 - **Weights 29 to 32.** The dual ternary code has no word of weight 29 (by hand). Words of weight 30, 31, 32 can only have sign patterns (15,15), (17,14), and (19,13) or (16,16); the remaining patterns are excluded by hand, the last one via Tarry's theorem.
 - **Collineations and the ternary code.** A plane of order 18 admits no collineation group of order 343 (including the non-abelian Singer groups); a collineation of order 7 forces 3-rank at most 169. Proof via the action on W = C3^⊥/E and its Witt class (`code/ternary/`).
 - **Order 19 and the 3-rank.** A collineation of order 19 forces 3-rank ≡ 6, 7, 8 or 9 (mod 18): the 17×17 quotient matrix has 3-rank at least 4, shown by an exhaustive search over point/line multiplicities in PG(2,3) and confirmed by an independent CP-SAT model (`code/order19/`).
