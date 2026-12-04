@@ -4,6 +4,18 @@
 
 Paper: [paper/small-words.pdf](paper/small-words.pdf) (source: `paper/small-words.tex`).
 
+## Current status: collineations (2026-12-04)
+
+|Aut Π| = 3^a·m with m ∈ {1, 5, 7, 19}. Every collineation group whose order involves two different primes other than 3·5 and 7:3 is excluded. What remains open:
+
+1. a collineation of order **5** (fixing a subplane PG(2,3));
+2. a collineation of order **7** (fixed-point-free);
+3. a collineation of order **19**; if one exists, then Aut Π = C19 exactly;
+4. a cyclic group of order **15** (two of the three types of its element of order 3 remain; one sub-case of the elation type is excluded);
+5. the non-abelian group **7:3** of order 21, only when its elements of order 3 fix exactly one point (all other types are excluded).
+
+Excluded since 2026-12-03: groups of order 49, 57 (19:3) and 343 (in the paper); for 7:3, elements of order 3 with 19, 13 or 7 fixed points or fixing a subplane PG(2,3) (computer-assisted, two implementations and checked LRAT proofs; not yet written into the paper).
+
 ## Results
 
 - **Odd sets.** Every weight-24 codeword is an even set: an odd set of size n+5 would be a blocking set without lines, which Bruen's bound (n+√n+1) excludes for n > 16. This is a direct consequence of Bruen (1970); the paper also gives a counting proof.
