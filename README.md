@@ -6,9 +6,9 @@ Paper: [paper/small-words.pdf](paper/small-words.pdf) (source: `paper/small-word
 
 ## Current status: collineations (2026-12-05)
 
-Aut Π is a 3-group, or C5 × P with P a 3-group of order at most 27, or C7, or 7⋊3, or C19 (Corollary autcor; the reductions for orders 3^a·5 and 3^a·7 are by hand, the exclusion of orders 49, 57, 343 and of most types of 7⋊3 is computer-assisted). What remains open:
+Aut Π is a 3-group, or C5, C15, C5 × C3², or C7, or 7⋊3, or C19 (Corollary autcor; the reductions for orders 3^a·5 and 3^a·7 are by hand, the exclusion of orders 49, 57, 343 and of most types of 7⋊3 is computer-assisted). What remains open:
 
-1. a collineation of order **5** (fixing a subplane PG(2,3)), alone or with a 3-group P of order 3, 9 or 27 centralizing it (cyclic of order 15: two of the three types of its element of order 3 remain; one sub-case of the elation type is excluded);
+1. a collineation of order **5** (fixing a subplane PG(2,3)), alone, as C15 (two of the three types of its element of order 3 remain; one sub-case of the elation type is excluded), or as C5 × C3² where C3² contains elements of order 3 with one fixed point (order 27, C9, and C3² made of elations with a common centre or common axis are excluded by hand via Tarry's theorem, Lemma tarry);
 2. a collineation of order **7** (fixed-point-free), alone or in **7⋊3**, where the elements of order 3 must be of flag type with exactly one fixed point;
 3. a collineation of order **19**; if one exists, then Aut Π = C19 exactly.
 
