@@ -13,7 +13,7 @@ Let $\Pi$ be a hypothetical projective plane of order $18$ and $\hat C$ its exte
 We note that $\hat C$ has no word of weight $24$ through the extension coordinate (a consequence of Bruen's bound on blocking sets). We describe the local structure of the remaining small words (hyperovals and even sets of size $24$),
 and restrict the stabilizer of a hyperoval to order $1,3,5$ or $19$, the last case forcing a cyclic stabilizer.
 The case $19$ follows from the non-existence of a collineation group of order $57$, which is computer-assisted; an independent exhaustive search covers it as well.
-By hand, a collineation group of order $3^a\cdot7$ ($a\ge1$) is $C_7\rtimes C_3$, and one of order $3^a\cdot5$ is $C_5$, $C_{15}$ or $C_5\times C_3^2$ (the last using Tarry's theorem); with the computer-assisted results, $\mathrm{Aut}\,\Pi$ is a $3$-group, $C_5$, $C_{15}$, $C_5\times C_3^2$, $C_7$, $C_7\rtimes C_3$ or $C_{19}$.
+By hand, a collineation group of order $3^a\cdot7$ ($a\ge1$) is $C_7\rtimes C_3$, and one of order $3^a\cdot5$ is $C_5$, $C_{15}$ or $C_5\times C_3^2$ (the last using Tarry's theorem); with the computer-assisted results, $\mathrm{Aut}\,\Pi$ is a $3$-group (of order at most $3^6$, as there is no abelian collineation group of order $81$), $C_5$, $C_{15}$, $C_5\times C_3^2$, $C_7$, $C_7\rtimes C_3$ or $C_{19}$.
 \end{abstract}
 
 \section{Setting}
@@ -478,9 +478,31 @@ Let $E(Q)$ be the group of elations with centre $Q$. A non-identity element fixe
 \end{proof}
 In particular, in the last paragraph of the proof of Proposition~\ref{o57}, $|M|\le3$.
 
+\begin{lemma}\label{par9}
+Let $g$ be a collineation of $\Pi$ of order $3^e$, $e\ge1$, and let $s$ be the number of point orbits of $\langle g\rangle$ whose stabilizer is contained in $\langle g^3\rangle$. Then $s$ is even.
+\end{lemma}
+\begin{proof}
+This is Hughes' argument for a character of order $3$. Let $\chi$ be the character of $\langle g\rangle$ with $\chi(g)=\omega$, $\omega=e^{2\pi i/3}$, so $\ker\chi=\langle g^3\rangle$. For a point orbit $O$ with representative $x_O$ put $e_O=\sum_{h\in\langle g\rangle}\chi(h)^{-1}\,h x_O$ in the complex permutation module; $e_O\ne0$ exactly when the stabilizer of $x_O$ lies in $\ker\chi$, and these $s$ vectors form an orthogonal basis of the $\chi$-isotypic component of the point module, and similarly for lines. The incidence map $N$ sends $e_O$ to $\sum_L c_{LO}e_L$ with $c_{LO}\in\mathbb Z[\omega]$, and since $N^\top N=18I+J$ and $J$ vanishes on the $\chi$-component, $C^*D_LC=18D_P$, where $D_P,D_L$ are the diagonal Gram matrices of the bases. For a cyclic group the point and line orbits with a given stabilizer are equinumerous, so $\det D_P=\det D_L$ and $|\det C|^2=18^s$. As $2$ is inert in $\mathbb Z[\omega]$, the norm $|\det C|^2$ has even $2$-adic valuation, so $s$ is even.
+\end{proof}
+For $e=1$ this is the familiar statement that an element of order $3$ has an odd number of fixed points (Lemma~\ref{coll}). In $PG(2,8)$ ($v_2(8)$ odd) all elements of order $3$ and $9$ satisfy the conclusion, while $PG(2,4)$ has elements of order $9$ that violate it.
+
+\begin{theorem}\label{noab81}
+$\Pi$ admits no abelian collineation group of order $81$. Consequently every $3$-subgroup of $\mathrm{Aut}\,\Pi$ has order at most $3^6$, and in Theorem~\ref{abel81} and Proposition~\ref{s28} the absence of abelian subgroups of order $\ge81$ holds for any collineation group.
+\end{theorem}
+\begin{proof}
+Let $E$ be abelian of order $81$. As in the proof of Theorem~\ref{abel81}, every element $g$ of order $3$ in $E$ is of flag type, with centre $Q_g$ and axis $\ell_g$ fixed by $E$, and $\mathrm{Fix}(h)\subseteq\ell_h$. So $Q_g\in\ell_h$ for all $g,h$ of order $3$; if two centres differ, all axes coincide. Dualizing if necessary, all $Q_g$ equal one point $Q$. Every non-identity element of $E$ has a power of order $3$, whose fixed lines pass through $Q$; so $E$ acts semiregularly on the $324$ lines not through $Q$.
+
+Fix an axis $M=\ell_g$. For $X\in M\setminus\{Q\}$ the stabilizer $E_X$ acts semiregularly on the $18$ lines through $X$ other than $M$, so $|E_X|\le9$, while the orbit of $X$ lies in the $18$ points of $M\setminus\{Q\}$, so $|E_X|\ge9$. Hence $M\setminus\{Q\}$ is the union of two orbits $O_1,O_2$ of length $9$, with stabilizers $A_1,A_2$ of order $9$. Let $B\le A_1$ have order $3$. Its fixed points lie on $\ell_B$ and include $Q$ and $O_1$, so $\ell_B=M$; the set $\mathrm{Fix}(B)\setminus\{Q\}\subseteq M\setminus\{Q\}$ is $E$-invariant, so $|\mathrm{Fix}(B)|\in\{10,19\}$, and Lemma~\ref{coll} gives $19$. So $B$ fixes $M$ pointwise and all lines through $Q$: it is a group of $(Q,M)$-elations. Since the $(Q,M)$-elations form a group of order dividing $18$, $A_1$ has only one subgroup of order $3$, so $A_1=\langle a\rangle$ is cyclic and $\langle a^3\rangle$ consists of $(Q,M)$-elations. If $a\in A_2$, then $\langle a\rangle$ fixes $M$ pointwise and consists of perspectivities with axis $M$; homologies have order dividing $17$, so $a$ would be an elation of order $9$, again impossible. So $a\notin A_2$, while $a^3\in A_2$.
+
+Now count the point orbits of $\langle a\rangle$. Every non-identity power of $a$ fixes only points of $M$, so the $324$ points off $M$ form $36$ orbits of length $9$. On $M$, $a$ fixes $Q$ and $O_1$, and acts on $O_2$ through $\langle a\rangle A_2/A_2$ of order $3$, which is semiregular on $O_2$; this gives $3$ orbits of length $3$. So $s=36+3=39$ is odd, contrary to Lemma~\ref{par9}.
+
+For the consequence, a group of order $3^m$ has an abelian subgroup of order $3^k$ with $k(k+1)/2\ge m$; with $k\le3$ this gives $m\le6$.
+\end{proof}
+This argument does not use Tarry's theorem; it uses Lemma~\ref{coll} (including the exclusion of even fixed-point numbers), Bruck's bound and Lemma~\ref{par9}. In the proof of Proposition~\ref{f147}(1) the bound $|P|\le3^{18}$ may be replaced by $|P|\le3^6$.
+
 \begin{corollary}\label{autcor}
-$\mathrm{Aut}\,\Pi$ is a $3$-group, or $C_5$, $C_{15}$, or $C_5\times C_3^2$ with $C_3^2$ containing elements of order $3$ with one fixed point (Theorem~\ref{m5}, Lemma~\ref{tarry}), or $C_7$, or $C_7\rtimes C_3$ (with elements of order $3$ of flag type with one fixed point, Proposition~\ref{o21}), or $C_{19}$ (Proposition~\ref{o57}).
-This uses Lemma~\ref{coll} (which rests on \cite{K17}), Proposition~\ref{f147}(3) to exclude $m\in\{49,343\}$, and Propositions~\ref{o57} and~\ref{o21}, all computer-assisted; Lemma~\ref{fix3}, Lemma~\ref{tau3}, Proposition~\ref{m7}, Lemma~\ref{h3geo}, Proposition~\ref{h3}, Theorem~\ref{m5}, Lemma~\ref{tarry} and Corollary~\ref{elgroup} are computer-free (apart from Lemma~\ref{coll}).
+$\mathrm{Aut}\,\Pi$ is a $3$-group of order at most $3^6$ (Theorem~\ref{noab81}), or $C_5$, $C_{15}$, or $C_5\times C_3^2$ with $C_3^2$ containing elements of order $3$ with one fixed point (Theorem~\ref{m5}, Lemma~\ref{tarry}), or $C_7$, or $C_7\rtimes C_3$ (with elements of order $3$ of flag type with one fixed point, Proposition~\ref{o21}), or $C_{19}$ (Proposition~\ref{o57}).
+This uses Lemma~\ref{coll} (which rests on \cite{K17}), Proposition~\ref{f147}(3) to exclude $m\in\{49,343\}$, and Propositions~\ref{o57} and~\ref{o21}, all computer-assisted; Lemma~\ref{fix3}, Lemma~\ref{tau3}, Proposition~\ref{m7}, Lemma~\ref{h3geo}, Proposition~\ref{h3}, Theorem~\ref{m5}, Lemma~\ref{tarry}, Corollary~\ref{elgroup}, Lemma~\ref{par9} and Theorem~\ref{noab81} are computer-free (apart from Lemma~\ref{coll}).
 \end{corollary}
 
 
