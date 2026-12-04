@@ -4,17 +4,13 @@
 
 Paper: [paper/small-words.pdf](paper/small-words.pdf) (source: `paper/small-words.tex`).
 
-## Current status: collineations (2026-12-04)
+## Current status: collineations (2026-12-05)
 
-|Aut Π| = 3^a·m with m ∈ {1, 5, 7, 19}. What remains open:
+Aut Π is a 3-group, or C5 × P with P a 3-group of order at most 27, or C7, or 7⋊3, or C19 (Corollary autcor; the reductions for orders 3^a·5 and 3^a·7 are by hand, the exclusion of orders 49, 57, 343 and of most types of 7⋊3 is computer-assisted). What remains open:
 
-1. a collineation of order **5** (fixing a subplane PG(2,3));
-2. a collineation of order **7** (fixed-point-free);
-3. a collineation of order **19**; if one exists, then Aut Π = C19 exactly;
-4. a group of order **3^a·5** with a ≥ 1; for the cyclic group of order 15, two of the three types of its element of order 3 remain (one sub-case of the elation type is excluded);
-5. a group of order **3^a·7** with a ≥ 1; for the group 7:3 of order 21, only the type whose elements of order 3 fix exactly one point remains.
-
-Excluded since 2026-12-03: groups of order 49, 57 (19:3) and 343 (in the paper); for 7:3, elements of order 3 with 19, 13 or 7 fixed points or fixing a subplane PG(2,3) (Proposition o21: 19 and 13 by hand, the others computer-assisted with two implementations and checked LRAT proofs; `code/order21/o21/`).
+1. a collineation of order **5** (fixing a subplane PG(2,3)), alone or with a 3-group P of order 3, 9 or 27 centralizing it (cyclic of order 15: two of the three types of its element of order 3 remain; one sub-case of the elation type is excluded);
+2. a collineation of order **7** (fixed-point-free), alone or in **7⋊3**, where the elements of order 3 must be of flag type with exactly one fixed point;
+3. a collineation of order **19**; if one exists, then Aut Π = C19 exactly.
 
 ## Results
 
