@@ -1,0 +1,13 @@
+o21f7 done-records (resume: each step's own done file is authoritative)
+1a gram13b.cpp -> gram13b.out           (one run, ~minutes-hours)
+1b(i) xy_lrat.py part 2 -> xyL_done_*.txt (926 jobs, LRAT two checkers)
+1b(ii) kfF.py xy -> xyF_done_*.txt        (926 jobs, independent encoding of the same relaxation)
+1c fa7b.cpp -> fa7b.out
+2  kfullB.py run -> kfB_done.txt ; kfF.py full -> kfF_done_*.txt ; controls: kfullB.py ctrl / kfF.py ctrl
+combo-check (mycombine == o21 combine on 926): OK, 0 differences
+1a DONE: gram13b (Bareiss) 25080 / 60 classes, compare13 -> see compare13.out; v1 rational version overflowed (kept as gram13b_v1_overflow.cpp)
+2 F DONE: 8/8 UNSAT full K-level, LRAT both checkers OK (kfF_done_0.txt)
+1c DONE: fa7c (row-wise, unlabelled-block refinement) 81 classes = o21 set; fa7b (column multiset) abandoned (too slow)
+2 B DONE: 8/8 UNSAT full K-level, LRAT OK (kfB_done.txt)
+1b(ii) DONE: xyF 926 jobs
+1b(i) DONE: xyL 926 (918 UNSAT LRAT OK / 8 SAT). extra: kf1 F UNKNOWN 7200s. report agents/o21f7.md

@@ -14,7 +14,7 @@ Paper: [paper/small-words.pdf](paper/small-words.pdf) (source: `paper/small-word
 4. a group of order **3^a·5** with a ≥ 1; for the cyclic group of order 15, two of the three types of its element of order 3 remain (one sub-case of the elation type is excluded);
 5. a group of order **3^a·7** with a ≥ 1; for the group 7:3 of order 21, only the type whose elements of order 3 fix exactly one point remains.
 
-Excluded since 2026-12-03: groups of order 49, 57 (19:3) and 343 (in the paper); for 7:3, elements of order 3 with 19, 13 or 7 fixed points or fixing a subplane PG(2,3) (computer-assisted, two implementations and checked LRAT proofs; not yet written into the paper).
+Excluded since 2026-12-03: groups of order 49, 57 (19:3) and 343 (in the paper); for 7:3, elements of order 3 with 19, 13 or 7 fixed points or fixing a subplane PG(2,3) (Proposition o21: 19 and 13 by hand, the others computer-assisted with two implementations and checked LRAT proofs; `code/order21/o21/`).
 
 ## Results
 

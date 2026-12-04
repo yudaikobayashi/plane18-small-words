@@ -1,0 +1,1 @@
+f1 full K-level impl F | UNKNOWN 7200.1 vars=876932 clauses=7405528
