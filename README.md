@@ -8,9 +8,11 @@ Paper: [paper/small-words.pdf](paper/small-words.pdf) (source: `paper/small-word
 
 Aut Π is a 3-group of order at most 3^4 and exponent at most 9 (Theorem s34, by hand plus the enumeration in `code/sylow3/`; Theorem no27; there is no abelian collineation group of order 81, Theorem noab81), or C5, C15, or C7, or 7⋊3, or C19 (Corollary autcor; the reductions for orders 3^a·5 and 3^a·7 are by hand, the exclusion of orders 49, 57, 343 and of most types of 7⋊3 is computer-assisted). What remains open:
 
-1. a collineation of order **5** (fixing a subplane PG(2,3)), alone, as C15 (two of the three types of its element of order 3 remain; one sub-case of the elation type is excluded), (a 3-group of order 27, C9 and C3² of elations are excluded by hand via Tarry's theorem, Lemma tarry; the remaining mixed C5 × C3² is excluded by computer, Proposition c5mix, `code/order5/c5mix/`, three independent implementations, the last one solving all 154,080 cases without symmetry reduction); the same argument shows that the elations with a given centre (or axis) form a group of order at most 3 with a common axis (Corollary elgroup, using Lemma hadel);
+1. a collineation of order **5** (fixing a subplane PG(2,3)), alone or in **C15** (two of the three types of its element of order 3 remain). Larger groups are excluded: a 3-group of order 27, C9 and C3² of elations by hand (Lemma tarry, Tarry's theorem), and the mixed C5 × C3² by computer (Proposition c5mix, `code/order5/c5mix/`, three independent implementations);
 2. a collineation of order **7** (fixed-point-free), alone or in **7⋊3**, where the elements of order 3 must be of flag type with exactly one fixed point;
 3. a collineation of order **19**; if one exists, then Aut Π = C19 exactly.
+
+Elations with a given centre (or axis) form a group of order at most 3 with a common axis (Corollary elgroup, using Lemma hadel).
 
 Orders of single collineations: only 1, 3, 5, 7, 9, 15, 19 remain possible. There is no collineation of order 27 (Theorem no27, computer, two independent programs in `code/order27/`; it reduces via Proposition ord27 and Lemma seq27 to sequences of length 9 over 6 symbols, of which not even 4 are compatible). For order 9, the case where g^3 is an elation and g fixes 13 points is excluded by hand (Proposition ord9f13, a short orbit count using Lemma cosets9; an earlier parity proof and computer checks in `code/order9/`).
 
