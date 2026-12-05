@@ -57,4 +57,10 @@ Orders of single collineations: only 1, 3, 5, 7, 9, 15, 19 remain possible. Ther
 
 Python 3.12 with python-sat, OR-Tools, SciPy, SymPy and NetworkX. The C++ programs build with `g++ -O2`.
 
-Related: [plane-order-18-collineation-groups](https://github.com/yudaikobayashi/plane-order-18-collineation-groups).
+## Related papers on the projective plane of order 18
+
+Each repository holds one paper.
+
+- [finite-projective-plane-order-18](https://github.com/yudaikobayashi/finite-projective-plane-order-18): no collineation of order 17 (computer-assisted).
+- [plane-order-18-collineation-groups](https://github.com/yudaikobayashi/plane-order-18-collineation-groups): the structure of the full collineation group.
+- [plane18-small-words](https://github.com/yudaikobayashi/plane18-small-words): small words in the binary code of the plane, and the computer searches used by the collineation paper.
