@@ -62,5 +62,5 @@ Python 3.12 with python-sat, OR-Tools, SciPy, SymPy and NetworkX. The C++ progra
 Each repository holds one paper.
 
 - [finite-projective-plane-order-18](https://github.com/yudaikobayashi/finite-projective-plane-order-18): no collineation of order 17 (computer-assisted).
-- [plane-order-18-collineation-groups](https://github.com/yudaikobayashi/plane-order-18-collineation-groups): the structure of the full collineation group.
+- [projective-plane-18-collineation-constraints](https://github.com/yudaikobayashi/projective-plane-18-collineation-constraints): the structure of the full collineation group.
 - [plane18-small-words](https://github.com/yudaikobayashi/plane18-small-words): small words in the binary code of the plane, and the computer searches used by the collineation paper.
