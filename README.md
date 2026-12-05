@@ -12,7 +12,7 @@ Aut Π is a 3-group of order at most 3^5 (Theorem s35, by hand; there is no abel
 2. a collineation of order **7** (fixed-point-free), alone or in **7⋊3**, where the elements of order 3 must be of flag type with exactly one fixed point;
 3. a collineation of order **19**; if one exists, then Aut Π = C19 exactly.
 
-Orders of single collineations: only 1, 3, 5, 7, 9, 15, 19, 27 remain possible. For order 9, the case where g^3 is an elation and g fixes 13 points is excluded by hand (Proposition ord9f13, a short orbit count using Lemma cosets9; an earlier parity proof and computer checks in `code/order9/`).
+Orders of single collineations: only 1, 3, 5, 7, 9, 15, 19, 27 remain possible. For order 9, the case where g^3 is an elation and g fixes 13 points is excluded by hand (Proposition ord9f13, a short orbit count using Lemma cosets9; an earlier parity proof and computer checks in `code/order9/`). A collineation of order 27 would have as its cube an element of order 9 whose cube is an elation and which fixes exactly one point (Proposition ord27), so excluding that type of order 9 would also exclude order 27.
 
 ## Results
 
