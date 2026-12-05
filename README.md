@@ -12,6 +12,8 @@ Aut Π is a 3-group of order at most 3^5 (Theorem s35, by hand; there is no abel
 2. a collineation of order **7** (fixed-point-free), alone or in **7⋊3**, where the elements of order 3 must be of flag type with exactly one fixed point;
 3. a collineation of order **19**; if one exists, then Aut Π = C19 exactly.
 
+Orders of single collineations: only 1, 3, 5, 7, 9, 15, 19, 27 remain possible. For order 9, the case where g^3 is an elation and g fixes 13 points is excluded by hand (Proposition ord9f13, orbit counting plus a mod-4 parity argument; computer check in `code/order9/`).
+
 ## Results
 
 - **Odd sets.** Every weight-24 codeword is an even set: an odd set of size n+5 would be a blocking set without lines, which Bruen's bound (n+√n+1) excludes for n > 16. This is a direct consequence of Bruen (1970); the paper also gives a counting proof.
