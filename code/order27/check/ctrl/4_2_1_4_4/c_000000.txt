@@ -1,0 +1,2 @@
+0 1 1 nb=1 max=2 k2=1 k3=0 k4=0 k5=0 k6=0 ex=14,14;
+# chunk done 0.0s

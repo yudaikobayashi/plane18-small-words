@@ -1,0 +1,60 @@
+== 3 3 1 3 2
+admissible rows: 324
+side classes: 2
+rows (from class sizes): 324
+subgroup orbits: 1
+full orbits: 1
+rows 324
+orbits 1
+max 3 cliques by size {1: 324, 2: 648, 3: 216}
+compared reps 1 mismatches 0
+== 4 4 1 4 2
+admissible rows: 4608
+side classes: 5
+rows (from class sizes): 4608
+subgroup orbits: 4
+full orbits: 2
+rows 4608
+orbits 2
+max 2 cliques by size {1: 4608, 2: 55296}
+compared reps 2 mismatches 0
+== 4 2 1 4 4
+admissible rows: 64
+side classes: 4
+rows (from class sizes): 64
+subgroup orbits: 1
+full orbits: 1
+rows 64
+orbits 1
+max 2 cliques by size {1: 64, 2: 32}
+compared reps 1 mismatches 0
+== 5 3 1 5 3
+admissible rows: 5400
+side classes: 8
+rows (from class sizes): 5400
+subgroup orbits: 6
+full orbits: 2
+rows 5400
+orbits 2
+max 1 cliques by size {1: 5400}
+compared reps 2 mismatches 0
+== 6 3 2 2 4
+admissible rows: 10368
+side classes: 18
+rows (from class sizes): 10368
+subgroup orbits: 10
+full orbits: 4
+rows 10368
+orbits 4
+max 3 cliques by size {1: 10368, 2: 15552, 3: 5184}
+compared reps 4 mismatches 0
+== 6 3 1 6 4
+admissible rows: 16848
+side classes: 22
+rows (from class sizes): 16848
+subgroup orbits: 16
+full orbits: 6
+rows 16848
+orbits 6
+max 3 cliques by size {1: 16848, 2: 28512, 3: 9504}
+compared reps 6 mismatches 0
