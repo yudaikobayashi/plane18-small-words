@@ -537,6 +537,20 @@ Let $P$ be a $3$-group of collineations and $z\in Z(P)$ of order $3$.
 \end{proof}
 The subgroups of $W\times W$ satisfying the constraints on elements of order $3$ and $9$ were also enumerated by computer (two independent programs); the largest have order $81$.
 
+\begin{lemma}\label{cosets9}
+Let $g$ be a collineation of order $9$ of a projective plane, $O$ a point orbit of $\langle g\rangle$ of length $9$, and $\lambda$ a line with $g^k\lambda\ne\lambda$ for all $k\not\equiv0\pmod 3$. Then $\lambda$ does not meet all three $\langle g^3\rangle$-orbits contained in $O$.
+\end{lemma}
+\begin{proof}
+Suppose $x_u=g^{e_u}x\in\lambda$ $(u=0,1,2)$ with $e_u\equiv u\pmod 3$, $x\in O$. Put $d_u=e_{u+1}-e_u\in\mathbb Z/9$ (indices mod $3$). Then $d_u\equiv1\pmod3$ and $d_0+d_1+d_2=0$. The line $g^{d_u}\lambda\ne\lambda$ contains $g^{d_u}x_u=x_{u+1}$. If $d_u=d_{u'}$ for $u\ne u'$, then $g^{d_u}\lambda$ contains the two distinct points $x_{u+1},x_{u'+1}$ of $\lambda$, so $g^{d_u}\lambda=\lambda$, a contradiction. Hence $\{d_0,d_1,d_2\}=\{1,4,7\}$, whose sum is $12\not\equiv0\pmod 9$.
+\end{proof}
+
+\begin{corollary}\label{yle2}
+Let $g$ have order $9$, $h=g^3$ a $(Q,\ell)$-elation, $T$ a $\langle g\rangle$-orbit of length $3$ on $\ell$, $M=\{m,gm,g^2m\}$ an orbit of length $3$ of lines through $Q$, and $R$ a point orbit (of length $9$) on the lines of $M$. Then a line $\lambda\ne\ell$ through a point $p\in T$ meets $R$ in at most $2$ points.
+\end{corollary}
+\begin{proof}
+$h$ fixes every line through $Q$ and acts semiregularly off $\ell$, so the three $\langle h\rangle$-orbits in $R$ are $R\cap m$, $R\cap gm$, $R\cap g^2m$, and $\lambda$ meets each line of $M$ once. If $g^k\lambda=\lambda$ with $3\nmid k$, then $g^k$ fixes $\lambda\cap\ell=p$, which is false. Apply Lemma~\ref{cosets9}.
+\end{proof}
+
 \begin{proposition}\label{ord9f13}
 Let $g$ be a collineation of order $9$ such that $h=g^3$ is a $(Q,\ell)$-elation. Then $|\mathrm{Fix}(g)|\ne13$.
 \end{proposition}
@@ -547,20 +561,9 @@ Since $g$ commutes with $h$, it fixes $Q$ and $\ell$; fixed points of $g$ lie on
 
 \emph{Data.} The $54$ lines $\ne\ell$ through the points of $T$ form six orbits $S_1,\dots,S_6$ of length $9$, each containing $3$ lines through each point of $T$. A line $\lambda\in S_r$ meets $m_i$ in a point of $P_i^{t_r(i)}$, $t_r(i)\in\{\pm1\}$, and meets $R_j$ in $y_r(j)$ points; both are independent of $\lambda\in S_r$. Counting the $19$ points of $\lambda$ gives $\sum_{j\le6}y_r(j)=\sum_{j>6}y_r(j)=3$. A point of $R_j$ lies on $y_s(j)$ lines of $S_s$; a point of $P_i^{\varepsilon}$ lies on one line of $S_s$ if $\varepsilon=t_s(i)$ and on none otherwise; a point of $T$ lies on $3$ lines of $S_s$.
 
-\emph{Equations.} Fix $\lambda\in S_r$ and count pairs (point of $\lambda$, line of $S_s$ through it). For $s\ne r$ every line of $S_s$ meets $\lambda$ once, so $3+y_r\cdot y_s+|\{i:t_r(i)=t_s(i)\}|=9$, i.e.
-\[t_r\cdot t_s=-2\,y_r\cdot y_s.\tag{a}\]
-For $s=r$ the count is $19+8=27$, so $3+\sum_jy_r(j)^2+12=27$ and $\sum_jy_r(j)^2=12$. A non-negative integer vector of length $6$ with sum $3$ has square sum $9$, $5$ or $3$, so $y_r$ is $(3)$ on one block ($j\le6$ or $j>6$) and $(1,1,1)$ on the other. Moreover a point of $R_j$ is joined to the $3$ points of $T$ by $3$ lines, so $\sum_ry_r(j)=3$ for every $j$; a column containing an entry $3$ has no other non-zero entry.
-
-\emph{Parity.} For $u,v,w\in\{\pm1\}^{12}$, $u\cdot v=12-2d(u,v)$ and $d(u,v)+d(v,w)+d(u,w)$ is even, so $u\cdot v+v\cdot w+u\cdot w\equiv0\pmod4$. By (a), for distinct $r,s,q$,
-\[y_r\cdot y_s+y_s\cdot y_q+y_r\cdot y_q\equiv0\pmod2.\tag{b}\]
-
-\emph{Combinatorics.} Let $x$ be the number of $r$ whose entry $3$ lies in the first block. The $6-x$ rows of type $(1,1,1)$ on the first block fill its $6-x$ columns without a $3$, so $6-x\in\{0,3,4,5,6\}$; likewise $x\in\{0,3,4,5,6\}$. Hence $x\in\{0,3,6\}$, and by symmetry $x\in\{3,6\}$.
-
-If $x=3$, the three rows with their $3$ in the second block fill three columns of it; the other three rows have their $1$'s on the remaining three columns, so they agree on the second block, while their $3$'s lie in distinct columns of the first block. Their pairwise products are $3$, and the sum in (b) is $9$, a contradiction.
-
-If $x=6$, let $B_r$ be the support of $y_r$ in the second block: six $3$-subsets of a $6$-set, each element in exactly three of them. Put $i_{rs}=|B_r\cap B_s|$; then $\sum_{s\ne r}i_{rs}=6$. By (b) there is $f$ with $i_{rs}\equiv f(r)+f(s)\pmod2$; replacing $f$ by $f+1$ we may assume $F=f^{-1}(1)$ has $|F|\le3$. For $r\in F$, $6\equiv|F^c|\pmod 2$, so $|F|\in\{0,2\}$. If $F=\emptyset$, all $i_{rs}\in\{0,2\}$, so each $r$ has two $s$ with $B_s=\overline{B_r}$; these two coincide and meet in $3$ points, which is odd. If $F=\{1,2\}$, then $i_{12}$ is even and the four odd numbers $i_{1k}$, $k\ge3$, sum to $6-i_{12}$. If $i_{12}=0$, some $B_k=B_1$, and then $i_{2k}=i_{21}=0$ is even, a contradiction. If $i_{12}=2$, then $i_{1k}=i_{2k}=1$ for $k\ge3$, so for fixed $k\ge3$ the three even numbers $i_{kk'}$, $k'\ge3$, sum to $4$, and some $B_{k'}=\overline{B_k}$; then $3=|B_1|=i_{1k}+i_{1k'}=2$, a contradiction.
+\emph{Count.} Fix $\lambda\in S_r$ and count pairs (point of $\lambda$, line of $S_r$ through it). The line $\lambda$ is counted at each of its $19$ points and every other line of $S_r$ meets $\lambda$ once, so the count is $27$; on the other hand it is $3+\sum_jy_r(j)^2+12$. Hence $\sum_jy_r(j)^2=12$. By Corollary~\ref{yle2}, $y_r(j)\le2$, so each block of $y_r$ (sum $3$) has square sum $3$ or $5$, and $\sum_jy_r(j)^2\le10$, a contradiction.
 \end{proof}
-This uses only orbit counting; Lemma~\ref{par9}, Lemma~\ref{hadel} and Tarry's theorem are not needed. A computer check confirms it: of the $594{,}800$ matrices $(y_r)$ satisfying the row and column conditions, none satisfies (b), and in the case $x=6$ none of the $7$ classes of supports is realized by vectors $t_r$ satisfying (a). The remaining elements of order $9$ (with $g^3$ an elation and $|\mathrm{Fix}(g)|\in\{1,7\}$, or $g^3$ not an elation) are not settled here.
+This uses only orbit counting; Lemma~\ref{par9}, Lemma~\ref{hadel} and Tarry's theorem are not needed. An earlier, longer proof (without Corollary~\ref{yle2}, using the relations $t_r\cdot t_s=-2\,y_r\cdot y_s$ between the sign vectors on the fixed lines, a mod-$4$ parity argument and a case analysis) and a computer check of it (none of the $594{,}800$ admissible matrices $(y_r)$ survives) give the same conclusion; Lemma~\ref{cosets9} was also checked in $PG(2,8)$. The remaining elements of order $9$ (with $g^3$ an elation and $|\mathrm{Fix}(g)|\in\{1,7\}$, or $g^3$ not an elation) are not settled here.
 
 \begin{corollary}\label{autcor}
 $\mathrm{Aut}\,\Pi$ is a $3$-group of order at most $3^5$ (Theorem~\ref{s35}), or $C_5$ or $C_{15}$ (Theorem~\ref{m5}, Lemma~\ref{tarry}, Proposition~\ref{c5mix}), or $C_7$, or $C_7\rtimes C_3$ (with elements of order $3$ of flag type with one fixed point, Proposition~\ref{o21}), or $C_{19}$ (Proposition~\ref{o57}).
